@@ -5,8 +5,9 @@ what make that claim verifiable instead of aspirational, and they are the reason
 a palette PR can be reviewed mechanically.
 
 Thresholds follow WCAG 2.1:
-  * 4.5:1 — normal body text (SC 1.4.3 AA)
-  * 3.0:1 — large text and UI component boundaries (SC 1.4.11)
+  * 4.5:1 — text, including labels on filled components (SC 1.4.3 AA)
+  * 3.0:1 — non-text UI boundaries (SC 1.4.11); borders are only checked for
+    visibility rather than a fixed ratio
 """
 
 from __future__ import annotations
@@ -30,9 +31,8 @@ BODY_TEXT_PAIRS = [
     ("Card", "Card Foreground"),
 ]
 
-# Text sitting on a filled component (buttons, badges, chips). Labels here are
-# routinely large or semibold, so 3:1 is the enforced floor; raising these to
-# 4.5:1 is tracked in ROADMAP.md.
+# Text sitting on a filled component (buttons, badges, chips). It is still text,
+# so it gets the same 4.5:1 AA floor as body copy.
 COMPONENT_TEXT_PAIRS = [
     ("Primary", "On Primary"),
     ("Secondary", "On Secondary"),
@@ -109,17 +109,17 @@ def test_body_text_meets_wcag_aa(palettes, background: str, foreground: str) -> 
 
 
 @pytest.mark.parametrize("background,foreground", COMPONENT_TEXT_PAIRS)
-def test_component_text_meets_minimum_contrast(
+def test_component_text_meets_wcag_aa(
     palettes, background: str, foreground: str
 ) -> None:
-    """Text on filled components must clear the 3:1 non-text/large-text floor."""
+    """Text on filled components must clear the 4.5:1 AA floor for normal text."""
     failures = [
         (row["No"], row["Product Type"], round(contrast_ratio(row[background], row[foreground]), 2))
         for row in palettes
-        if contrast_ratio(row[background], row[foreground]) < 3.0
+        if contrast_ratio(row[background], row[foreground]) < 4.5
     ]
     assert not failures, (
-        f"{background}/{foreground} below 3:1 in {len(failures)} palette(s): "
+        f"{background}/{foreground} below 4.5:1 in {len(failures)} palette(s): "
         f"{failures[:8]}"
     )
 
