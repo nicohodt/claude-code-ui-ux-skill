@@ -404,7 +404,30 @@ Each rule carries a recommended layout pattern, style priority, color mood, typo
 
 </details>
 
-> The tables above document 67 named styles; the full `styles.csv` database ships 84. [Documenting the rest](CONTRIBUTING.md) is an open, beginner-friendly task.
+<details>
+<summary><b>Mobile styles (17)</b></summary>
+
+| # | Style | Best For |
+|---|-------|----------|
+| 1 | Bauhaus (包豪斯) | Mobile-first onboarding, artisan brands, editorial apps |
+| 2 | Minimalist Monochrome | Luxury fashion, editorial publications, portfolio apps |
+| 3 | Modern Dark (Cinema Mobile) | Developer tools, professional productivity, streaming apps |
+| 4 | SaaS Mobile (High-Tech Boutique) | B2B dashboards, analytics, operations apps |
+| 5 | Terminal CLI (Mobile) | Developer tools, retro game companions, studio portfolios |
+| 6 | Kinetic Brutalism (Mobile) | Immersive storytelling, music platforms, limited releases |
+| 7 | Flat Design Mobile (Touch-First) | Cross-platform apps, dense dashboards, touch-first onboarding |
+| 8 | Material You (MD3 Mobile) | Android apps, productivity tools, Material 3 dashboards |
+| 9 | Neo Brutalism (Mobile) | Creative tools, collaboration apps, Gen Z e-commerce |
+| 10 | Bold Typography (Mobile Poster) | Creative brand launches, event pages, editorial apps |
+| 11 | Academia (Scholarly Mobile) | Knowledge management, deep reading, roleplaying apps |
+| 12 | Cyberpunk Mobile HUD | Gaming dashboards, sci-fi companion tools, monitoring displays |
+| 13 | Bitcoin DeFi (Mobile) | DeFi dashboards, wallets, fintech apps |
+| 14 | Claymorphism (Mobile) | Children’s education, creative tools, mascot-led apps |
+| 15 | Enterprise SaaS (Mobile) | B2B management, productivity, enterprise companion apps |
+| 16 | Sketch Hand-Drawn (Mobile) | Low-fidelity prototypes, picturebook apps, educational tools |
+| 17 | Neumorphism (Mobile) | Smart home controls, simple utilities, health monitors |
+
+</details>
 
 ---
 
