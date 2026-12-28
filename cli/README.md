@@ -58,7 +58,7 @@ Then just ask your assistant for UI work in plain language — the skill activat
 Build a landing page for my SaaS product
 ```
 
-**Requires Python 3.x** for the search scripts (standard library only).
+**Requires Node.js 22.12+** for the installer, and **Python 3.x** for the search scripts (standard library only).
 
 ## GitHub Authentication
 
