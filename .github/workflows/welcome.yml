@@ -15,10 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     if: github.repository == 'nicohodt/claude-code-ui-ux-skill'
     steps:
-      - uses: actions/first-interaction@v1
+      - uses: actions/first-interaction@v3
         with:
-          repo-token: ${{ secrets.GITHUB_TOKEN }}
-          issue-message: >
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
+          issue_message: >
             👋 Thanks for opening your first issue here — welcome!
 
 
@@ -26,7 +26,7 @@ jobs:
             the [contributing guide](https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/CONTRIBUTING.md#your-first-contribution-in-5-minutes)
             has a five-minute path that doesn't require cloning the repo — most of this
             project's design data is plain CSV you can edit in the browser.
-          pr-message: >
+          pr_message: >
             🎉 Thanks for your first pull request — this is exactly how the project grows.
 
 

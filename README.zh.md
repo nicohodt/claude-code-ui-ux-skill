@@ -182,7 +182,7 @@ uipro uninstall             # 卸载技能（自动检测平台）
 uipro uninstall --global    # 卸载全局安装
 ```
 
-**前置要求：** Python 3.x，仅使用标准库 —— 搜索脚本不安装任何东西，也不发起网络请求。用 `python3 --version` 检查；如果缺失，请从 [python.org](https://www.python.org/downloads/) 或系统包管理器安装。这些步骤是给**你（真人用户）**的 —— 使用本技能的 AI 被明确要求绝不在你的机器上安装软件。
+**前置要求：** 使用 CLI 安装需要 Node.js 22.12+；搜索脚本需要 Python 3.x，仅使用标准库 —— 搜索脚本不安装任何东西，也不发起网络请求。用 `python3 --version` 检查；如果缺失，请从 [python.org](https://www.python.org/downloads/) 或系统包管理器安装。这些步骤是给**你（真人用户）**的 —— 使用本技能的 AI 被明确要求绝不在你的机器上安装软件。
 
 ---
 

@@ -22,7 +22,9 @@ jobs:
       # 3.9 build for ARM macOS runners.
       matrix:
         include:
-          - os: ubuntu-latest
+          # Pinned: setup-python has no 3.9 build for Ubuntu 26.04, which is
+          # what ubuntu-latest now resolves to.
+          - os: ubuntu-24.04
             python-version: '3.9'
           - os: ubuntu-latest
             python-version: '3.11'
