@@ -264,6 +264,37 @@ def _get_bm25(filepath, search_cols, data):
 
 
 # ============ SEARCH FUNCTIONS ============
+def _one_edit_away(left, right):
+    """Check Levenshtein distance one without building a distance matrix."""
+    if abs(len(left) - len(right)) > 1:
+        return False
+    if len(left) > len(right):
+        left, right = right, left
+    for i, char in enumerate(left):
+        if char != right[i]:
+            # Skip the mismatch in both words for a substitution, or only
+            # in the longer word for an insertion/deletion.
+            start = i + 1 if len(left) == len(right) else i
+            return left[start:] == right[i + 1:]
+    return len(left) != len(right)
+
+
+def _recover_terms(bm25, query):
+    """Retry only if every token can be recovered, to avoid unrelated hits."""
+    vocabulary = bm25.vocabulary()
+    recovered = []
+    for token in dict.fromkeys(bm25.tokenize(query)):
+        if len(token) < 4:  # Avoid guessing at short words and acronyms.
+            return ""
+        matches = (term for term in vocabulary if _one_edit_away(token, term))
+        # Prefer completions, then break ties independently of CSV row order.
+        best = min(matches, key=lambda term: (not term.startswith(token), term), default=None)
+        if not best:
+            return ""
+        recovered.append(best)
+    return " ".join(recovered)
+
+
 def _search_csv(filepath, search_cols, output_cols, query, max_results):
     """Core search function using BM25. Returns (results, bm25_or_none)."""
     if not filepath.exists():
@@ -279,6 +310,10 @@ def _search_csv(filepath, search_cols, output_cols, query, max_results):
 
     bm25 = _get_bm25(filepath, search_cols, data)
     ranked = bm25.score(query)
+    if ranked and ranked[0][1] == 0:
+        recovered = _recover_terms(bm25, query)
+        if recovered:
+            ranked = bm25.score(recovered)
 
     results = []
     for idx, score in ranked[:max_results]:

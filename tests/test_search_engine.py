@@ -104,12 +104,27 @@ def test_nonsense_query_misses_cleanly(core) -> None:
     assert "suggestions" in result, "a miss should always carry a suggestions key"
 
 
-def test_partial_match_still_offers_suggestions(core) -> None:
-    """A near-miss on real vocabulary should propose alternatives."""
-    result = core.search("glassmorphis", domain="style")
-    assert result["count"] == 0 or result["results"]
-    if result["count"] == 0:
-        assert result.get("suggestions"), "a near-miss should suggest terms"
+@pytest.mark.parametrize("query", ["glassmorphis", "glassmorqhism", "glassmorrphism"])
+def test_partial_match_still_offers_suggestions(core, query) -> None:
+    """Recover a missing, substituted or extra character on a complete miss."""
+    result = core.search(query, domain="style")
+    assert result["query"] == query
+    assert result["count"] > 0
+    assert result["results"][0]["Style Category"] == "Glassmorphism"
+
+
+def test_typo_recovery_preserves_existing_hits(core) -> None:
+    exact = core.search("minimalism", domain="style")
+    mixed = core.search("minimalism glassmorphis", domain="style")
+    assert exact["results"]
+    assert mixed["results"] == exact["results"]
+
+
+def test_typo_recovery_leaves_distant_misses_alone(core) -> None:
+    result = core.search("glassmorphzz", domain="style")
+    assert result["count"] == 0
+    assert "glassmorphism" in result["suggestions"]
+    assert core.search("glassmorphis zzqqxx", domain="style")["count"] == 0
 
 
 def test_design_system_generation_is_complete(design_system) -> None:
@@ -168,10 +183,19 @@ def test_markdown_output_format_is_supported(design_system) -> None:
 
 
 def _run_cli(*args: str) -> subprocess.CompletedProcess:
+    """Invoke search.py and decode its output as UTF-8.
+
+    ``search.py`` deliberately forces a UTF-8 stdout wrapper so its box-drawing
+    output survives redirection on Windows. ``text=True`` alone would decode
+    that with the *locale* codec (cp1252 on Windows runners), which raises
+    UnicodeDecodeError on the box characters and hands back ``None``.
+    """
     return subprocess.run(
         [sys.executable, str(SCRIPTS_DIR / "search.py"), *args],
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        errors="replace",
         timeout=120,
     )
 
