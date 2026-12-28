@@ -6,6 +6,8 @@ Veritabanında **84 arayüz stili, 195 renk paleti, 82 yazı tipi eşleşmesi, 1
 
 > Bu, kurulum ve ilk kullanım bölümlerini kapsayan kısmi bir Türkçe çeviridir. Tabloların, diğer örneklerin ve sorun giderme bölümünün tamamı [İngilizce README'de](README.md) bulunur. [简体中文](README.zh.md) sürümü de mevcut.
 
+Bu proje, Next Level Builder'ın [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) projesine dayanır. npm'deki `ui-ux-pro-max-cli` paketi özgün projeye aittir. Bu sürümü kurmak için eklenti kataloğunu veya `npx skills add nicohodt/claude-code-ui-ux-skill --skill ui-ux-pro-max` komutunu kullan.
+
 ## Hızlı başlangıç
 
 ### Claude Code eklenti kataloğundan kurulum

@@ -33,6 +33,7 @@ Contributions of every size count equally here. There is no minimum bar.
 
 ## Acknowledgements
 
+- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) by Next Level Builder and its contributors, the project this one is based on
 - The [Contributor Covenant](https://www.contributor-covenant.org) for our [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Google Fonts](https://fonts.google.com) for the typography data underpinning the font pairings
 - Everyone who has filed an issue, asked a question in Discussions, or told someone else about the project

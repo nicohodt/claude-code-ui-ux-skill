@@ -4,6 +4,8 @@
 
 Built for **[Claude Code](https://claude.com/product/claude-code)**. Works with Cursor, Windsurf, GitHub Copilot, Codex, Gemini CLI, and 14 more AI coding assistants.
 
+This project is based on [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) by Next Level Builder, which created the original database, search engine and CLI. This version adds contrast tests for every palette, typo-tolerant search, seven more stacks, CJK fonts and WCAG 2.2 guidelines.
+
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.md">🇺🇸 English</a> |
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.zh.md">🇨🇳 简体中文</a> |
@@ -17,7 +19,6 @@ Built for **[Claude Code](https://claude.com/product/claude-code)**. Works with 
 </p>
 
 <p align="center">
-  <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/releases"><img src="https://img.shields.io/github/v/release/nicohodt/claude-code-ui-ux-skill?style=for-the-badge&color=blue" alt="Latest release of the Claude Code UI/UX skill"></a>
   <img src="https://img.shields.io/badge/reasoning_rules-164-green?style=for-the-badge" alt="164 industry design reasoning rules">
   <img src="https://img.shields.io/badge/UI_styles-84-purple?style=for-the-badge" alt="84 UI design styles">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nicohodt/claude-code-ui-ux-skill?style=for-the-badge&color=green" alt="MIT licensed"></a>
@@ -25,9 +26,8 @@ Built for **[Claude Code](https://claude.com/product/claude-code)**. Works with 
 
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/nicohodt/claude-code-ui-ux-skill/tests.yml?branch=main&style=flat-square&label=tests" alt="Test suite status"></a>
-  <img src="https://img.shields.io/badge/tests-231-brightgreen?style=flat-square" alt="231 automated tests">
+  <img src="https://img.shields.io/badge/tests-235-brightgreen?style=flat-square" alt="235 automated tests">
   <img src="https://img.shields.io/badge/WCAG-enforced_in_CI-success?style=flat-square" alt="WCAG contrast enforced in CI">
-  <a href="https://www.npmjs.com/package/ui-ux-pro-max-cli"><img src="https://img.shields.io/npm/dm/ui-ux-pro-max-cli?style=flat-square&label=npm%20downloads" alt="npm downloads per month"></a>
   <img src="https://img.shields.io/badge/dependencies-0-success?style=flat-square" alt="Zero Python runtime dependencies">
 </p>
 
@@ -37,32 +37,6 @@ Built for **[Claude Code](https://claude.com/product/claude-code)**. Works with 
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/graphs/contributors"><img src="https://img.shields.io/github/contributors/nicohodt/claude-code-ui-ux-skill?style=flat-square&label=contributors" alt="Contributors"></a>
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/stargazers"><img src="https://img.shields.io/github/stars/nicohodt/claude-code-ui-ux-skill?style=flat-square&logo=github" alt="GitHub stars"></a>
 </p>
-
----
-
-## 🙌 We want your pull request
-
-This project is **built by its contributors** — every UI style, palette, and industry rule is a row in a CSV file that anyone can add. No design degree required, no build step to learn, no CLA to sign.
-
-**Our promise to contributors:**
-
-| | |
-|---|---|
-| ⚡ **Fast review** | Every PR gets a first response within **48 hours**. No PR rots here. |
-| 📝 **No CLA, no paperwork** | MIT in, MIT out. Open a PR and you're done. |
-| 🧩 **One CSV row is a real contribution** | Adding a single color palette or UX rule is a genuine, credited, merge-worthy PR. |
-| 🏆 **Everyone gets credit** | All contributors are listed in [CONTRIBUTORS.md](CONTRIBUTORS.md) and in the release notes. |
-| 💬 **Questions are welcome** | Stuck on your first PR? [Open a Discussion](https://github.com/nicohodt/claude-code-ui-ux-skill/discussions) — we'd rather help than have you give up. |
-| 🎁 **100% free forever** | No premium tier, no paywalled data, no "enterprise edition". Everything lives in this repo. |
-
-**Start here:**
-
-- 🌱 [**Good first issues**](https://github.com/nicohodt/claude-code-ui-ux-skill/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) — small, well-scoped, and waiting for you
-- 🆘 [**Help wanted**](https://github.com/nicohodt/claude-code-ui-ux-skill/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) — bigger pieces we can't get to
-- 📖 [**CONTRIBUTING.md**](CONTRIBUTING.md) — a 5-minute path from fork to merged PR
-- 💡 [**Contribution ideas**](#-what-we-need-right-now) — a concrete wish list, below
-
-> **New to open source?** This is a deliberately friendly first repo. The most valuable contributions are plain text in CSV files — no TypeScript, no Python, no tooling. See [your first contribution in 5 minutes](CONTRIBUTING.md#your-first-contribution-in-5-minutes).
 
 ---
 
@@ -87,6 +61,12 @@ This project is **built by its contributors** — every UI style, palette, and i
 ---
 
 ## What this skill does
+
+<p align="center">
+  <a href="https://nicohodt.github.io/claude-code-ui-ux-skill/ui-styles/"><img src="docs/assets/style-gallery.png" alt="Six of the 84 UI styles in the skill, including glassmorphism, neumorphism and brutalism, each with a preview, color palette and accessibility rating" width="800"></a>
+</p>
+
+Browse the whole database online: [UI styles](https://nicohodt.github.io/claude-code-ui-ux-skill/ui-styles/) · [color palettes](https://nicohodt.github.io/claude-code-ui-ux-skill/color-palettes/) · [font pairings](https://nicohodt.github.io/claude-code-ui-ux-skill/font-pairings/) · [UX guidelines](https://nicohodt.github.io/claude-code-ui-ux-skill/ux-guidelines/) · [tech stacks](https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/)
 
 AI coding assistants are excellent at writing components and terrible at deciding what those components should look like. Left alone, they converge on the same purple-gradient, 16px-everything, no-focus-state page — what people now call *AI slop*.
 
@@ -152,7 +132,15 @@ Ask for *"a landing page for my beauty spa"* and the agent produces this **befor
 /plugin install ui-ux-pro-max@claude-code-ui-ux-skill
 ```
 
-### Install with the CLI (works with every supported assistant)
+### Install in Cursor, Windsurf, Codex and other agents
+
+```bash
+npx skills add nicohodt/claude-code-ui-ux-skill --skill ui-ux-pro-max
+```
+
+### Install with the upstream CLI
+
+> The `ui-ux-pro-max-cli` package on npm is published by the original UI UX Pro Max project. It installs their version of the skill, without the additions made in this repository. Use one of the two methods above to get this version.
 
 ```bash
 npm install -g ui-ux-pro-max-cli
@@ -242,7 +230,7 @@ Every one of the 195 color palettes is checked in CI on every push:
 
 This surfaced 14 palettes shipping white text on mid-tone backgrounds at ratios as low as **2.28:1** — below even the large-text floor. They're fixed, every component text pair now clears 4.5:1, and the test prevents a regression.
 
-The wider suite — **231 tests** — also covers CSV structural integrity (ragged rows, duplicate columns, sequential IDs, shared stack schema), search behaviour across all 12 domains and 29 stacks, design-system generation, and consistency between the numbers in these docs and the actual database.
+The wider suite — **235 tests** — also covers CSV structural integrity (ragged rows, duplicate columns, sequential IDs, shared stack schema), search behaviour across all 12 domains and 29 stacks, design-system generation, and consistency between the numbers in these docs and the actual database.
 
 ```bash
 pip install pytest && pytest        # run it yourself
@@ -599,6 +587,30 @@ gh pr create
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community standards |
 | [SECURITY.md](SECURITY.md) | How to report a vulnerability |
 
+### 🙌 We want your pull request
+
+This project is **built by its contributors** — every UI style, palette, and industry rule is a row in a CSV file that anyone can add. No design degree required, no build step to learn, no CLA to sign.
+
+**Our promise to contributors:**
+
+| | |
+|---|---|
+| ⚡ **Fast review** | Every PR gets a first response within **48 hours**. No PR rots here. |
+| 📝 **No CLA, no paperwork** | MIT in, MIT out. Open a PR and you're done. |
+| 🧩 **One CSV row is a real contribution** | Adding a single color palette or UX rule is a genuine, credited, merge-worthy PR. |
+| 🏆 **Everyone gets credit** | All contributors are listed in [CONTRIBUTORS.md](CONTRIBUTORS.md) and in the release notes. |
+| 💬 **Questions are welcome** | Stuck on your first PR? [Open a Discussion](https://github.com/nicohodt/claude-code-ui-ux-skill/discussions) — we'd rather help than have you give up. |
+| 🎁 **100% free forever** | No premium tier, no paywalled data, no "enterprise edition". Everything lives in this repo. |
+
+**Start here:**
+
+- 🌱 [**Good first issues**](https://github.com/nicohodt/claude-code-ui-ux-skill/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) — small, well-scoped, and waiting for you
+- 🆘 [**Help wanted**](https://github.com/nicohodt/claude-code-ui-ux-skill/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) — bigger pieces we can't get to
+- 📖 [**CONTRIBUTING.md**](CONTRIBUTING.md) — a 5-minute path from fork to merged PR
+- 💡 [**Contribution ideas**](#-what-we-need-right-now) — a concrete wish list, below
+
+> **New to open source?** This is a deliberately friendly first repo. The most valuable contributions are plain text in CSV files — no TypeScript, no Python, no tooling. See [your first contribution in 5 minutes](CONTRIBUTING.md#your-first-contribution-in-5-minutes).
+
 ### 💡 What we need right now
 
 Pick anything from this list, open a PR — no need to ask permission first.
@@ -637,7 +649,7 @@ A skill is a folder of instructions and data that [Claude Code](https://claude.c
 
 ### Which Claude skill is best for UI/UX design?
 
-This one is the most complete open-source option: 84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines and 164 industry reasoning rules, all searchable offline. It's MIT licensed, has no paid tier, and works in 19 AI coding assistants — not just Claude Code.
+It depends on what you need. This one suits you if you want a large searchable reference: 84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines and 164 industry reasoning rules, all searchable offline. Text contrast in every palette is tested at 4.5:1. It is based on UI UX Pro Max, the larger original project. For a lighter skill focused on visual direction, look at Anthropic's `frontend-design`.
 
 ### Does this work with Cursor and Windsurf too?
 
@@ -669,7 +681,7 @@ No. Most contributions are documenting a style, palette or rule that already exi
 
 ### Which languages is the documentation available in?
 
-English and [简体中文](README.zh.md). Translations into other languages are actively wanted — see [Ways to contribute](CONTRIBUTING.md#ways-to-contribute).
+English and [简体中文](README.zh.md) in full. Short guides exist in Turkish, Spanish, French, German, Portuguese, Japanese and Hindi, linked at the top of this page.
 
 ---
 
@@ -748,7 +760,7 @@ Use `fix:` for patches, `feat:` for minor versions, `feat!:` or `BREAKING CHANGE
 
 ## License
 
-[MIT](LICENSE) — free for personal and commercial use.
+[MIT](LICENSE), free for personal and commercial use. Original work copyright Next Level Builder ([UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)).
 
 ## Also works with
 

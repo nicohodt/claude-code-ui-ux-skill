@@ -133,11 +133,17 @@ When modifying files:
 - The README promises a **48-hour first response on issues and PRs**. If that
   stops being true, change the promise rather than leaving it stale.
 
+- `docs/` reference pages, `sitemap.xml` and `llms.txt` are generated. After any
+  data change run `python3 scripts/build-docs.py`; a test fails if they are stale.
+- The project is based on UI UX Pro Max by Next Level Builder. Keep their copyright
+  line in `LICENSE` and the credit in the READMEs. The `ui-ux-pro-max-cli` npm
+  package is theirs, so do not present it as this repository's package.
+
 ## Testing
 
 ```bash
 pip install pytest
-pytest                     # 231 tests; config lives in pytest.ini
+pytest                     # 235 tests; config lives in pytest.ini
 ```
 
 Tests live in `tests/` at the repo root and run against the **source of truth**

@@ -3,28 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claude Code UI/UX Skill — The Open-Source Claude Skill That Makes AI Design Better</title>
-<meta name="description" content="The open-source Claude skill for UI and UX design. 84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines and 164 industry rules across 29 tech stacks. Works with Claude Code, Cursor, Windsurf, Copilot and more. MIT licensed, free forever.">
+<title>Claude Code UI/UX Skill: 84 styles, 195 palettes, 29 stacks</title>
+<meta name="description" content="Open-source Claude skill for UI/UX design. Gives Claude Code, Cursor and Windsurf 84 styles, 195 color palettes, 82 font pairings and 105 UX rules.">
 <link rel="canonical" href="https://nicohodt.github.io/claude-code-ui-ux-skill/">
 <meta name="author" content="nicohodt">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-<meta name="keywords" content="claude skill, claude code skill, claude ui ux skill, ai ui design, ai ux design, claude code design, design system generator, cursor skill, windsurf skill, ai coding assistant design">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Claude Code UI/UX Skill">
 <meta property="og:title" content="Claude Code UI/UX Skill — The Open-Source Claude Skill That Makes AI Design Better">
 <meta property="og:description" content="Give Claude Code, Cursor and Windsurf a real design brain: 84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines and 164 industry rules. Free, MIT licensed, open to contributors.">
 <meta property="og:url" content="https://nicohodt.github.io/claude-code-ui-ux-skill/">
+<meta property="og:image" content="https://nicohodt.github.io/claude-code-ui-ux-skill/assets/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Claude Code UI/UX Skill: design rules your coding agent can search">
 <meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="zh_CN">
 
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nicohodt.github.io/claude-code-ui-ux-skill/assets/social-preview.png">
 <meta name="twitter:title" content="Claude Code UI/UX Skill — Make AI-Generated Design Actually Good">
 <meta name="twitter:description" content="The open-source Claude skill for UI/UX: 84 styles, 195 palettes, 82 font pairings, 164 industry rules, 29 stacks. MIT licensed.">
 
-<link rel="alternate" hreflang="en" href="https://nicohodt.github.io/claude-code-ui-ux-skill/">
-<link rel="alternate" hreflang="zh" href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.zh.md">
-<link rel="alternate" hreflang="x-default" href="https://nicohodt.github.io/claude-code-ui-ux-skill/">
 
 <script type="application/ld+json">
 {
@@ -41,11 +41,13 @@
       "operatingSystem": "macOS, Windows, Linux",
       "url": "https://nicohodt.github.io/claude-code-ui-ux-skill/",
       "codeRepository": "https://github.com/nicohodt/claude-code-ui-ux-skill",
-      "downloadUrl": "https://www.npmjs.com/package/ui-ux-pro-max-cli",
+      "downloadUrl": "https://github.com/nicohodt/claude-code-ui-ux-skill/archive/refs/heads/main.zip",
+      "isBasedOn": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "image": "https://nicohodt.github.io/claude-code-ui-ux-skill/assets/social-preview.png",
       "installUrl": "https://github.com/nicohodt/claude-code-ui-ux-skill#quick-start",
       "license": "https://opensource.org/licenses/MIT",
       "isAccessibleForFree": true,
-      "softwareRequirements": "Python 3.x, Node.js 18+",
+      "softwareRequirements": "Python 3.x",
       "keywords": "claude skill, claude code, ui design, ux design, design system, color palette, typography, accessibility",
       "offers": {
         "@type": "Offer",
@@ -72,7 +74,7 @@
         "29 tech stack implementation guides",
         "Offline BM25 search engine, no API keys or network calls",
         "WCAG AA contrast enforced in CI across all 195 palettes",
-        "231 automated tests covering data integrity, accessibility and search"
+        "235 automated tests covering data integrity, accessibility and search"
       ]
     },
     {
@@ -104,7 +106,7 @@
           "name": "Which Claude skill is best for UI and UX design?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Claude Code UI/UX Skill (UI/UX Pro Max) is the most complete open-source option: 84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines and 164 industry reasoning rules, all searchable offline. It is MIT licensed, has no paid tier, and works in 19 AI coding assistants including Claude Code, Cursor and Windsurf."
+            "text": "It depends on what you need. This skill suits you if you want a large searchable reference: 84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines and 164 industry reasoning rules, all searchable offline. Text contrast in every palette is tested at 4.5:1. It is based on UI UX Pro Max, the larger original project. For a lighter skill focused on visual direction, look at Anthropic's frontend-design."
           }
         },
         {
@@ -112,7 +114,7 @@
           "name": "How do I install the Claude Code UI/UX skill?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In Claude Code run /plugin marketplace add nicohodt/claude-code-ui-ux-skill followed by /plugin install ui-ux-pro-max@claude-code-ui-ux-skill. For any other assistant, run npm install -g ui-ux-pro-max-cli and then uipro init --ai claude (or cursor, windsurf, copilot, codex, gemini, and more)."
+            "text": "In Claude Code run /plugin marketplace add nicohodt/claude-code-ui-ux-skill followed by /plugin install ui-ux-pro-max@claude-code-ui-ux-skill. For other agents, run npx skills add nicohodt/claude-code-ui-ux-skill --skill ui-ux-pro-max."
           }
         },
         {
@@ -120,7 +122,7 @@
           "name": "Does this Claude skill work with Cursor and Windsurf?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Run uipro init --ai cursor or uipro init --ai windsurf. The skill also supports GitHub Copilot, Codex CLI, Gemini CLI, Antigravity, Kiro, Qoder, Roo Code, KiloCode, Trae, OpenCode, Continue, CodeBuddy, Droid, Warp, Augment and CodeWhale."
+            "text": "Yes. Run npx skills add nicohodt/claude-code-ui-ux-skill --skill ui-ux-pro-max and choose your agent. The skill also supports GitHub Copilot, Codex CLI, Gemini CLI, Antigravity, Kiro, Qoder, Roo Code, KiloCode, Trae, OpenCode, Continue, CodeBuddy, Droid, Warp, Augment and CodeWhale."
           }
         },
         {
@@ -305,8 +307,17 @@
     <li><b>195</b><span>Color palettes</span></li>
     <li><b>82</b><span>Font pairings</span></li>
     <li><b>164</b><span>Industry rules</span></li>
-    <li><b>98</b><span>UX guidelines</span></li>
+    <li><b>105</b><span>UX guidelines</span></li>
     <li><b>29</b><span>Tech stacks</span></li>
+  </ul>
+
+  <h2 id="browse">Browse the design database</h2>
+  <ul>
+    <li><a href="ui-styles/">84 UI design styles with CSS keywords</a></li>
+    <li><a href="color-palettes/">195 color palettes by product type</a></li>
+    <li><a href="font-pairings/">82 Google Fonts pairings</a></li>
+    <li><a href="ux-guidelines/">105 UX guidelines with code examples</a></li>
+    <li><a href="stacks/">UI guidelines for 29 tech stacks</a></li>
   </ul>
 
   <h2 id="problem">Why AI-generated design looks the same</h2>
@@ -332,10 +343,8 @@
 <pre><code>/plugin marketplace add nicohodt/claude-code-ui-ux-skill
 /plugin install ui-ux-pro-max@claude-code-ui-ux-skill</code></pre>
 
-  <h3>Any assistant (CLI)</h3>
-<pre><code>npm install -g ui-ux-pro-max-cli
-cd /path/to/your/project
-uipro init --ai claude      # or cursor, windsurf, copilot, codex, gemini…</code></pre>
+  <h3>Cursor, Windsurf, Codex and other agents</h3>
+<pre><code>npx skills add nicohodt/claude-code-ui-ux-skill --skill ui-ux-pro-max</code></pre>
 
   <p>Then just ask, in plain language:</p>
 <pre><code>Build a landing page for my SaaS product</code></pre>
@@ -381,7 +390,7 @@ uipro init --ai claude      # or cursor, windsurf, copilot, codex, gemini…</co
   <p>
     This surfaced 14 palettes shipping white text on mid-tone backgrounds at ratios as low as
     <strong>2.28:1</strong> — below even the large-text floor. They are fixed, and the test prevents
-    a regression. The wider suite of <strong>231 tests</strong> also covers CSV structural integrity,
+    a regression. The wider suite of <strong>235 tests</strong> also covers CSV structural integrity,
     search behaviour across all 12 domains and 29 stacks, design-system generation, and consistency
     between the documented numbers and the actual database.
   </p>
@@ -437,13 +446,13 @@ uipro init --ai claude      # or cursor, windsurf, copilot, codex, gemini…</co
   design, layout, color, typography or accessibility work.</p>
 
   <h3>Which Claude skill is best for UI/UX design?</h3>
-  <p>This is the most complete open-source option available: 84 UI styles, 195 color palettes, 82 font
-  pairings, 105 UX guidelines and 164 industry reasoning rules, all searchable offline. It is MIT licensed,
-  has no paid tier, and works across 19 AI coding assistants rather than Claude Code alone.</p>
+  <p>It depends on what you need. This skill suits you if you want a large searchable reference: 84 UI styles, 195 color palettes, 82 font
+  pairings, 105 UX guidelines and 164 industry reasoning rules, all searchable offline. Text contrast in
+  every palette is tested at 4.5:1. It is based on UI UX Pro Max, the larger original project. For a lighter
+  skill focused on visual direction, look at Anthropic's <code>frontend-design</code>.</p>
 
   <h3>Does this Claude skill work with Cursor and Windsurf?</h3>
-  <p>Yes — run <code>uipro init --ai cursor</code> or <code>uipro init --ai windsurf</code>. Seventeen other
-  assistants are supported too.</p>
+  <p>Yes. Run <code>npx skills add nicohodt/claude-code-ui-ux-skill --skill ui-ux-pro-max</code> and choose your agent.</p>
 
   <h3>Does it need an API key or send data anywhere?</h3>
   <p>No. The database is local CSV and the search engine uses only the Python standard library. No network
@@ -469,10 +478,9 @@ uipro init --ai claude      # or cursor, windsurf, copilot, codex, gemini…</co
     <a href="https://github.com/nicohodt/claude-code-ui-ux-skill">GitHub</a> ·
     <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/CONTRIBUTING.md">Contributing</a> ·
     <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/discussions">Discussions</a> ·
-    <a href="https://www.npmjs.com/package/ui-ux-pro-max-cli">npm</a> ·
     <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.zh.md">简体中文</a>
   </p>
-  <p>MIT licensed. Maintained by <a href="https://github.com/nicohodt">@nicohodt</a> and everyone who sends a pull request.</p>
+  <p>MIT licensed. Maintained by <a href="https://github.com/nicohodt">@nicohodt</a> and everyone who sends a pull request. Based on <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">UI UX Pro Max</a> by Next Level Builder.</p>
 </footer>
 
 </body>

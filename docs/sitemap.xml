@@ -1,27 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://nicohodt.github.io/claude-code-ui-ux-skill/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nicohodt.github.io/claude-code-ui-ux-skill/"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.zh.md"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nicohodt.github.io/claude-code-ui-ux-skill/"/>
-  </url>
-  <url>
-    <loc>https://github.com/nicohodt/claude-code-ui-ux-skill</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/CONTRIBUTING.md</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.zh.md</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/color-palettes/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/font-pairings/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/angular/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/astro/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/avalonia/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/blazor/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/flutter/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/html-tailwind/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/ionic/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/javafx/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/jetpack-compose/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/kotlin-multiplatform/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/laravel/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/lit/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/nextjs/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/nuxt-ui/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/nuxtjs/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/qwik/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/react-native/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/react/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/remix/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/shadcn/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/solid/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/svelte/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/swiftui/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/threejs/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/uno/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/uwp/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/vue/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/winui/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/wpf/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/ui-styles/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/ux-guidelines/</loc></url>
 </urlset>
