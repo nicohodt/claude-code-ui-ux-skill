@@ -1,7 +1,7 @@
 {
   "name": "ui-ux-pro-max",
   "displayName": "Claude Code UI/UX Skill (UI/UX Pro Max)",
-  "description": "The open-source Claude Code skill for UI/UX design. Searchable design intelligence: 84 UI styles, 192 color palettes, 74 font pairings, 99 UX guidelines, 161 industry reasoning rules, and 25 chart types across 22 tech stacks. Works with Claude Code, Cursor, Windsurf, Copilot, Codex, and Gemini CLI.",
+  "description": "The open-source Claude Code skill for UI/UX design. Searchable design intelligence: 84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines, 164 industry reasoning rules, and 25 chart types across 29 tech stacks. Works with Claude Code, Cursor, Windsurf, Copilot, Codex, and Gemini CLI.",
   "version": "2.11.0",
   "author": "nicohodt",
   "license": "MIT",

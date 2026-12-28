@@ -139,7 +139,7 @@ The `Code Example Good` / `Code Example Bad` pair is what makes a guideline stic
 No,Category,Guideline,Description,Do,Don't,Code Good,Code Bad,Severity,Docs URL
 ```
 
-Then register the stack name in `src/ui-ux-pro-max/scripts/search.py` so `--stack <your-stack>` resolves. Copy an existing file such as `react.csv` as your starting point.
+Then register the stack name in `STACK_CONFIG` in `src/ui-ux-pro-max/scripts/core.py` so `--stack <your-stack>` resolves. Copy an existing file such as `react.csv` as your starting point.
 
 ### Translate the README
 
@@ -154,13 +154,13 @@ claude-code-ui-ux-skill/
 ├── src/ui-ux-pro-max/          # ← SOURCE OF TRUTH. Edit here.
 │   ├── data/                   # CSV databases
 │   │   ├── styles.csv          # 84 UI styles
-│   │   ├── colors.csv          # 192 color palettes
-│   │   ├── typography.csv      # 74 font pairings
-│   │   ├── products.csv        # 192 product types
-│   │   ├── ui-reasoning.csv    # 161 industry reasoning rules
-│   │   ├── ux-guidelines.csv   # 99 UX rules
+│   │   ├── colors.csv          # 195 color palettes
+│   │   ├── typography.csv      # 82 font pairings
+│   │   ├── products.csv        # 195 product types
+│   │   ├── ui-reasoning.csv    # 164 industry reasoning rules
+│   │   ├── ux-guidelines.csv   # 105 UX rules
 │   │   ├── icons.csv, motion.csv, charts.csv, landing.csv, ...
-│   │   └── stacks/             # 22 per-framework guideline files
+│   │   └── stacks/             # 29 per-framework guideline files
 │   ├── scripts/                # search.py (CLI), core.py (BM25 engine), design_system.py
 │   └── templates/              # per-assistant skill templates
 ├── cli/                        # npm installer (ui-ux-pro-max-cli)

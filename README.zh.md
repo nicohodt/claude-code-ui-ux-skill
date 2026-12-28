@@ -1,25 +1,31 @@
 # Claude Code UI/UX 技能 — 面向 Claude、Cursor 与 Windsurf 的 AI 设计智能
 
-**让 AI 生成的界面真正好看的开源 Claude 技能。** 与其指望模型猜出一个像样的设计，这个技能直接给它一个可检索的设计智能数据库 —— **84 种 UI 风格、192 套配色方案、74 组字体配对、99 条 UX 指南、161 条行业推理规则，以及覆盖 22 种技术栈的 25 种图表类型** —— 并用一个生成器把任意产品需求转化成完整、具体的设计系统。
+**让 AI 生成的界面真正好看的开源 Claude 技能。** 与其指望模型猜出一个像样的设计，这个技能直接给它一个可检索的设计智能数据库 —— **84 种 UI 风格、195 套配色方案、82 组字体配对、105 条 UX 指南、164 条行业推理规则，以及覆盖 29 种技术栈的 25 种图表类型** —— 并用一个生成器把任意产品需求转化成完整、具体的设计系统。
 
 专为 **[Claude Code](https://claude.com/product/claude-code)** 打造，同时兼容 Cursor、Windsurf、GitHub Copilot、Codex、Gemini CLI 等 19 款 AI 编程助手。
 
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.md">🇺🇸 English</a> |
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.zh.md">🇨🇳 简体中文</a> |
-  <a href="README.tr.md">🇹🇷 Türkçe</a>
+  <a href="README.tr.md">🇹🇷 Türkçe</a> |
+  <a href="README.es.md">🇪🇸 Español</a> |
+  <a href="README.fr.md">🇫🇷 Français</a> |
+  <a href="README.de.md">🇩🇪 Deutsch</a> |
+  <a href="README.pt-BR.md">🇧🇷 Português</a> |
+  <a href="README.ja.md">🇯🇵 日本語</a> |
+  <a href="README.hi.md">🇮🇳 हिन्दी</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/releases"><img src="https://img.shields.io/github/v/release/nicohodt/claude-code-ui-ux-skill?style=for-the-badge&color=blue" alt="最新版本"></a>
-  <img src="https://img.shields.io/badge/推理规则-161-green?style=for-the-badge" alt="161 条推理规则">
+  <img src="https://img.shields.io/badge/推理规则-164-green?style=for-the-badge" alt="164 条推理规则">
   <img src="https://img.shields.io/badge/UI_风格-84-purple?style=for-the-badge" alt="84 种 UI 风格">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nicohodt/claude-code-ui-ux-skill?style=for-the-badge&color=green" alt="MIT 许可证"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/nicohodt/claude-code-ui-ux-skill/tests.yml?branch=main&style=flat-square&label=tests" alt="测试状态"></a>
-  <img src="https://img.shields.io/badge/自动化测试-192-brightgreen?style=flat-square" alt="192 个自动化测试">
+  <img src="https://img.shields.io/badge/自动化测试-231-brightgreen?style=flat-square" alt="231 个自动化测试">
   <img src="https://img.shields.io/badge/WCAG-CI_强制校验-success?style=flat-square" alt="CI 强制校验 WCAG 对比度">
   <img src="https://img.shields.io/badge/依赖-0-success?style=flat-square" alt="零 Python 运行时依赖">
 </p>
@@ -66,8 +72,8 @@ AI 编程助手很擅长写组件，却很不擅长决定这些组件应该长�
 
 这个技能补上了模型自身缺失的三件东西：
 
-1. **一个可检索的设计知识库。** 84 种 UI 风格、192 套按行业匹配的配色、74 组字体配对、99 条 UX 指南、105 条图标条目，全部以 CSV 形式本地存储，用 BM25 + 正则混合搜索引擎查询。无 API 调用、无网络请求、无密钥。
-2. **把产品映射到设计的推理规则。** 161 条行业规则，知道银行类应用不该用 AI 紫渐变，冥想类应用不该用数据密集的仪表板布局。
+1. **一个可检索的设计知识库。** 84 种 UI 风格、195 套按行业匹配的配色、82 组字体配对、105 条 UX 指南、105 条图标条目，全部以 CSV 形式本地存储，用 BM25 + 正则混合搜索引擎查询。无 API 调用、无网络请求、无密钥。
+2. **把产品映射到设计的推理规则。** 164 条行业规则，知道银行类应用不该用 AI 紫渐变，冥想类应用不该用数据密集的仪表板布局。
 3. **交付前检查清单。** 对比度、焦点态、点击区域尺寸、减弱动效、响应式断点 —— 在 AI 说"完成了"之前逐项验证。
 
 输入 *"给我的美容水疗做一个落地页"*，AI 会在写第一行 CSS **之前**先产出：
@@ -191,10 +197,10 @@ uipro uninstall --global    # 卸载全局安装
 | | 纯提示词 | 使用本技能 |
 |---|---|---|
 | **风格选择** | 训练数据的平均值 —— 通常又是紫色渐变 | 从 84 种有据可查的风格中按行业匹配 |
-| **配色** | 每次现编，文件之间不一致 | 192 套配色与产品类型 1:1 对应，全项目复用 |
-| **字体** | 永远是 "Inter, sans-serif" | 74 组精选配对，附 Google Fonts 导入代码 |
-| **无障碍** | 你不提就不管 | 强制执行 99 条 UX 规则，交付前校验 WCAG AA 对比度 |
-| **反模式** | 照抄不误 | 161 条行业规则明确写出**不该做什么** |
+| **配色** | 每次现编，文件之间不一致 | 195 套配色与产品类型 1:1 对应，全项目复用 |
+| **字体** | 永远是 "Inter, sans-serif" | 82 组精选配对，附 Google Fonts 导入代码 |
+| **无障碍** | 你不提就不管 | 强制执行 105 条 UX 规则，交付前校验 WCAG AA 对比度 |
+| **反模式** | 照抄不误 | 164 条行业规则明确写出**不该做什么** |
 | **跨会话一致性** | 每次从零开始 | `--persist` 写入 `design-system/MASTER.md`，下次会话直接读取 |
 | **成本** | 反复用 token 解释你的审美 | 本地 CSV 查询，零 API 调用 |
 
@@ -204,25 +210,23 @@ uipro uninstall --global    # 卸载全局安装
 
 很多设计工具都"声称"支持无障碍。在这里，它是一个会让构建失败的测试。
 
-全部 192 套配色在每次 push 时都会在 CI 中校验：
+全部 195 套配色在每次 push 时都会在 CI 中校验：
 
 | 校验项 | 阈值 | 状态 |
 |---|---|---|
-| 正文文字（`Background`/`Foreground`） | 4.5:1 — WCAG AA | ✅ 全部 192 套 |
-| 卡片文字（`Card`/`Card Foreground`） | 4.5:1 — WCAG AA | ✅ 全部 192 套 |
-| 组件文字（`On Primary`、`On Secondary`、`On Accent`、`On Destructive`） | 3:1 — WCAG 1.4.11 | ✅ 全部 192 套 |
+| 正文文字（`Background`/`Foreground`） | 4.5:1 — WCAG AA | ✅ 全部 195 套 |
+| 卡片文字（`Card`/`Card Foreground`） | 4.5:1 — WCAG AA | ✅ 全部 195 套 |
+| 组件文字（`On Primary`、`On Secondary`、`On Accent`、`On Destructive`） | 4.5:1 — WCAG AA | ✅ 全部 195 套 |
 | 每个颜色都是合法的 hex 或 `rgba()` | — | ✅ 已强制 |
 | 边框绝不会与背景融为一体 | — | ✅ 已强制 |
 
-这项校验发现了 14 套在中间色调上使用白色文字的配色，最低对比度仅 **2.28:1** —— 低于大号文字的底线。它们已被修复，测试也确保不会再次退化。
+这项校验发现了 14 套在中间色调上使用白色文字的配色，最低对比度仅 **2.28:1** —— 低于大号文字的底线。它们已被修复，所有组件文字现在都达到 4.5:1，测试也确保不会再次退化。
 
-完整测试套件共 **192 个测试**，还覆盖 CSV 结构完整性（残缺行、重复列、序号连续性、技术栈统一 schema）、全部 12 个检索域与 22 个技术栈的搜索行为、设计系统生成，以及文档中的数字与实际数据库的一致性。
+完整测试套件共 **231 个测试**，还覆盖 CSV 结构完整性（残缺行、重复列、序号连续性、技术栈统一 schema）、全部 12 个检索域与 29 个技术栈的搜索行为、设计系统生成，以及文档中的数字与实际数据库的一致性。
 
 ```bash
 pip install pytest && pytest        # 你可以自己运行
 ```
-
-把所有组件文字对比度提升到完整的 4.5:1 是[路线图的首要事项](ROADMAP.md)，也是一个很好的贡献方向。
 
 ---
 
@@ -237,11 +241,11 @@ pip install pytest && pytest        # 你可以自己运行
                               ▼
 ┌─────────────────────────────────────────────────────────────────┐
 │  2. 多域检索（5 路并行）                                          │
-│     • 产品类型匹配 (192 类)                                      │
+│     • 产品类型匹配 (195 类)                                      │
 │     • 风格推荐 (84 种)                                           │
-│     • 配色方案选择 (192 套)                                       │
+│     • 配色方案选择 (195 套)                                       │
 │     • 落地页模式 (34 种)                                          │
-│     • 字体配对 (74 组)                                            │
+│     • 字体配对 (82 组)                                            │
 └─────────────────────────────────────────────────────────────────┘
                               │
                               ▼
@@ -261,7 +265,7 @@ pip install pytest && pytest        # 你可以自己运行
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-### 161 条行业专属推理规则
+### 164 条行业专属推理规则
 
 | 类别 | 示例 |
 |------|------|
@@ -283,12 +287,12 @@ pip install pytest && pytest        # 你可以自己运行
 ## 功能特性
 
 - **84 种 UI 风格** —— 玻璃拟态、粘土拟态、极简主义、粗野主义、新拟态、便当盒网格、深色模式、AI 原生 UI 等
-- **192 套配色方案** —— 行业专属，与 192 种产品类型 1:1 对齐
-- **74 组字体配对** —— 精选组合，含 Google Fonts 导入代码
+- **195 套配色方案** —— 行业专属，与 195 种产品类型 1:1 对齐
+- **82 组字体配对** —— 精选组合，含 Google Fonts 导入代码
 - **25 种图表类型** —— 面向仪表板与分析场景，附图表库推荐
-- **22 种技术栈** —— 各栈专属实现指南
-- **99 条 UX 指南** —— 最佳实践、反模式与无障碍规则
-- **161 条推理规则** —— 行业特定的设计系统生成
+- **29 种技术栈** —— 各栈专属实现指南
+- **105 条 UX 指南** —— 最佳实践、反模式与无障碍规则
+- **164 条推理规则** —— 行业特定的设计系统生成
 - **16 组 GSAP 动效预设** —— 悬停、滚动揭示、错落入场、页面转场、视差、加载
 - **105 条图标条目** —— Phosphor、Heroicons、Lucide 推荐，附导入代码
 - **设计旋钮** —— 用 `--variance`、`--motion`、`--density` 调节输出倾向
@@ -385,7 +389,7 @@ pip install pytest && pytest        # 你可以自己运行
 
 </details>
 
-> 上面的表格收录了 67 种命名风格；完整的 `styles.csv` 数据库共有 84 种。[补齐其余部分](CONTRIBUTING.md)是一个对新手友好的公开任务。
+> 移动端的 17 种风格见[英文版 README](README.md)，`styles.csv` 中的 84 种风格现已全部收录在文档中。
 
 ---
 
@@ -408,15 +412,16 @@ pip install pytest && pytest        # 你可以自己运行
 | 类别 | 技术栈 |
 |------|--------|
 | **Web (HTML)** | HTML + Tailwind（默认） |
-| **React 生态** | React、Next.js、shadcn/ui |
+| **React 生态** | React、Next.js、Remix (React Router)、shadcn/ui |
 | **Vue 生态** | Vue、Nuxt.js、Nuxt UI |
 | **Angular** | Angular |
+| **.NET Web** | Blazor |
 | **PHP** | Laravel (Blade、Livewire、Inertia.js) |
-| **其他 Web** | Svelte、Astro、Three.js |
+| **其他 Web** | Svelte、Astro、Three.js、Solid、Qwik、Lit |
 | **桌面端** | JavaFX、WPF、WinUI 3、Avalonia、Uno Platform、UWP |
 | **iOS** | SwiftUI |
 | **Android** | Jetpack Compose |
-| **跨平台** | React Native、Flutter |
+| **跨平台** | React Native、Flutter、Ionic、Kotlin Multiplatform |
 
 在提示词中说明你的技术栈即可，不说则默认使用 HTML + Tailwind。
 
@@ -548,14 +553,13 @@ gh pr create
 
 | 方向 | 需要什么 | 难度 |
 |------|---------|------|
-| 🎨 **UI 风格** | 补齐 `styles.csv` 中尚未写入 README 表格的 17 种风格 | 🟢 新手 |
-| 🌈 **配色方案** | 覆盖不足的行业：农业、物流、公共部门、教育 | 🟢 新手 |
-| 🔤 **字体配对** | 非拉丁文字配对 —— 中日韩、阿拉伯语、天城文、西里尔 | 🟢 新手 |
-| 🏭 **行业规则** | 161 条之外的任何行业：非营利、政务、交易平台、硬件 | 🟢 新手 |
-| ♿ **UX 指南** | WCAG 2.2 补充、认知无障碍、屏幕阅读器模式 | 🟡 中级 |
-| 🌍 **翻译** | 你的语言版本 `README.[lang].md` —— 西、法、德、日、葡、印地语 | 🟢 新手 |
+| 🌈 **配色方案** | 覆盖不足的行业：物流、公共部门、教育 | 🟢 新手 |
+| 🔤 **字体配对** | 更多非拉丁文字配对 —— 阿拉伯语、天城文、西里尔 | 🟢 新手 |
+| 🏭 **行业规则** | 164 条之外的任何行业：非营利、政务、交易平台、硬件 | 🟢 新手 |
+| ♿ **UX 指南** | 认知无障碍、屏幕阅读器模式 | 🟡 中级 |
+| 🌍 **翻译** | 由母语者审校现有的部分翻译，或新增 `README.[lang].md` | 🟢 新手 |
 | 📚 **文档与示例** | 技能改进页面的真实前后对比案例 | 🟢 新手 |
-| 🧱 **新技术栈** | Solid、Qwik、Remix、Blazor、Ionic、Lit、Kotlin Multiplatform | 🟡 中级 |
+| 🧱 **新技术栈** | 现有 29 种之外的任何框架 | 🟡 中级 |
 | ✨ **GSAP 预设** | 更多动效层级，Framer Motion / Motion One 等价实现 | 🟡 中级 |
 | 🔍 **搜索引擎** | `core.py` 的排序质量、同义词处理、容错匹配 | 🔴 高级 |
 | 🖥️ **CLI** | 新增助手目标平台、改进 `uipro init` 诊断信息 | 🟡 中级 |
@@ -581,7 +585,7 @@ gh pr create
 
 ### 哪个 Claude 技能最适合做 UI/UX 设计？
 
-本项目是目前最完整的开源选项：84 种 UI 风格、192 套配色、74 组字体配对、99 条 UX 指南、161 条行业推理规则，全部可离线检索。MIT 许可、没有付费版，并且支持 19 款 AI 编程助手 —— 不只是 Claude Code。
+本项目是目前最完整的开源选项：84 种 UI 风格、195 套配色、82 组字体配对、105 条 UX 指南、164 条行业推理规则，全部可离线检索。MIT 许可、没有付费版，并且支持 19 款 AI 编程助手 —— 不只是 Claude Code。
 
 ### 支持 Cursor 和 Windsurf 吗？
 

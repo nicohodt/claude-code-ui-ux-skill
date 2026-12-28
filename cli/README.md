@@ -2,7 +2,7 @@
 
 **Installer for the [Claude Code UI/UX Skill](https://github.com/nicohodt/claude-code-ui-ux-skill) — the open-source Claude skill that makes AI-generated UI and UX actually good.**
 
-One command drops a searchable design-intelligence database into your project: **84 UI styles, 192 color palettes, 74 font pairings, 99 UX guidelines, 161 industry reasoning rules and 25 chart types across 22 tech stacks** — for Claude Code, Cursor, Windsurf, GitHub Copilot, Codex, Gemini CLI and 13 more assistants.
+One command drops a searchable design-intelligence database into your project: **84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines, 164 industry reasoning rules and 25 chart types across 29 tech stacks** — for Claude Code, Cursor, Windsurf, GitHub Copilot, Codex, Gemini CLI and 13 more assistants.
 
 Runs fully offline. No API keys, no telemetry, no network calls at query time.
 

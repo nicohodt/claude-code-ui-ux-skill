@@ -10,6 +10,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Added
+
+- **Seven tech stacks:** Solid, Qwik, Remix (React Router), Blazor, Ionic, Lit and Kotlin Multiplatform, for 29 in total.
+- **Eight CJK font pairings** for Japanese, Simplified and Traditional Chinese, and Korean.
+- **Six WCAG 2.2 guidelines:** focus not obscured, dragging movements, target size, consistent help, redundant entry and accessible authentication.
+- **Three agriculture product types** with matching palettes and reasoning rules.
+- **Partial README translations** in Spanish, French, German, Brazilian Portuguese, Japanese and Hindi.
+
+### Changed
+
+- The CLI now requires **Node.js 22.12 or later**.
+
 ### Fixed
 
 - **Accessibility: 14 color palettes failed WCAG contrast.** `On Secondary` and `On Destructive` were set to white on mid-tone backgrounds, producing ratios as low as **2.28:1** — below even the 3:1 floor for large text and UI components. All 14 now use a dark foreground and clear **4.5:1**. Affected palettes: Notes & Writing App, Food Delivery, Weather App, Booking & Appointment, Grocery & Shopping List, Parenting & Baby Tracker, Expense Splitter, Calculator & Unit Converter, Running & Cycling GPS, Calorie & Nutrition Counter, Water & Hydration Reminder, Local Events & Discovery, Home Decoration & Interior Design, Open Source Project Landing.

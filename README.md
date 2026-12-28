@@ -1,25 +1,31 @@
 # Claude Code UI/UX Skill — AI Design Intelligence for Claude, Cursor & Windsurf
 
-**The open-source Claude skill that makes AI-generated UI and UX actually good.** Instead of hoping the model guesses a decent design, this skill gives it a searchable design-intelligence database — **84 UI styles, 192 color palettes, 74 font pairings, 99 UX guidelines, 161 industry reasoning rules, and 25 chart types across 22 tech stacks** — and a generator that turns any product brief into a complete, concrete design system.
+**The open-source Claude skill that makes AI-generated UI and UX actually good.** Instead of hoping the model guesses a decent design, this skill gives it a searchable design-intelligence database — **84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines, 164 industry reasoning rules, and 25 chart types across 29 tech stacks** — and a generator that turns any product brief into a complete, concrete design system.
 
 Built for **[Claude Code](https://claude.com/product/claude-code)**. Works with Cursor, Windsurf, GitHub Copilot, Codex, Gemini CLI, and 14 more AI coding assistants.
 
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.md">🇺🇸 English</a> |
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.zh.md">🇨🇳 简体中文</a> |
-  <a href="README.tr.md">🇹🇷 Türkçe</a>
+  <a href="README.tr.md">🇹🇷 Türkçe</a> |
+  <a href="README.es.md">🇪🇸 Español</a> |
+  <a href="README.fr.md">🇫🇷 Français</a> |
+  <a href="README.de.md">🇩🇪 Deutsch</a> |
+  <a href="README.pt-BR.md">🇧🇷 Português</a> |
+  <a href="README.ja.md">🇯🇵 日本語</a> |
+  <a href="README.hi.md">🇮🇳 हिन्दी</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/releases"><img src="https://img.shields.io/github/v/release/nicohodt/claude-code-ui-ux-skill?style=for-the-badge&color=blue" alt="Latest release of the Claude Code UI/UX skill"></a>
-  <img src="https://img.shields.io/badge/reasoning_rules-161-green?style=for-the-badge" alt="161 industry design reasoning rules">
+  <img src="https://img.shields.io/badge/reasoning_rules-164-green?style=for-the-badge" alt="164 industry design reasoning rules">
   <img src="https://img.shields.io/badge/UI_styles-84-purple?style=for-the-badge" alt="84 UI design styles">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nicohodt/claude-code-ui-ux-skill?style=for-the-badge&color=green" alt="MIT licensed"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/nicohodt/claude-code-ui-ux-skill/tests.yml?branch=main&style=flat-square&label=tests" alt="Test suite status"></a>
-  <img src="https://img.shields.io/badge/tests-192-brightgreen?style=flat-square" alt="192 automated tests">
+  <img src="https://img.shields.io/badge/tests-231-brightgreen?style=flat-square" alt="231 automated tests">
   <img src="https://img.shields.io/badge/WCAG-enforced_in_CI-success?style=flat-square" alt="WCAG contrast enforced in CI">
   <a href="https://www.npmjs.com/package/ui-ux-pro-max-cli"><img src="https://img.shields.io/npm/dm/ui-ux-pro-max-cli?style=flat-square&label=npm%20downloads" alt="npm downloads per month"></a>
   <img src="https://img.shields.io/badge/dependencies-0-success?style=flat-square" alt="Zero Python runtime dependencies">
@@ -86,8 +92,8 @@ AI coding assistants are excellent at writing components and terrible at decidin
 
 This skill fixes that by giving the agent three things it doesn't have on its own:
 
-1. **A design knowledge base it can search.** 84 UI styles, 192 industry-matched color palettes, 74 font pairings, 99 UX guidelines and 105 icon entries, all stored locally as CSV and queried with a BM25 + regex hybrid search engine. No API calls, no network, no keys.
-2. **Reasoning rules that map a product to a design.** 161 industry-specific rules that know a banking app should not use AI-purple gradients, and that a meditation app should not use a data-dense dashboard layout.
+1. **A design knowledge base it can search.** 84 UI styles, 195 industry-matched color palettes, 82 font pairings, 105 UX guidelines and 105 icon entries, all stored locally as CSV and queried with a BM25 + regex hybrid search engine. No API calls, no network, no keys.
+2. **Reasoning rules that map a product to a design.** 164 industry-specific rules that know a banking app should not use AI-purple gradients, and that a meditation app should not use a data-dense dashboard layout.
 3. **A pre-delivery checklist.** Contrast ratios, focus states, touch targets, reduced-motion, responsive breakpoints — checked before the agent says "done".
 
 Ask for *"a landing page for my beauty spa"* and the agent produces this **before** writing a line of CSS:
@@ -211,10 +217,10 @@ uipro uninstall --global    # Remove the global install
 | | Plain prompting | With this Claude UI/UX skill |
 |---|---|---|
 | **Style choice** | Whatever is statistically average — usually the same purple gradient | Matched to your industry from 84 documented styles |
-| **Colors** | Invented per request, inconsistent between files | 192 palettes mapped 1:1 to product types, reused across the project |
-| **Typography** | "Inter, sans-serif" every single time | 74 curated pairings with ready Google Fonts imports |
-| **Accessibility** | Mentioned only if you ask | 99 UX rules enforced, WCAG AA contrast checked pre-delivery |
-| **Anti-patterns** | Reproduced happily | 161 industry rules say explicitly what *not* to do |
+| **Colors** | Invented per request, inconsistent between files | 195 palettes mapped 1:1 to product types, reused across the project |
+| **Typography** | "Inter, sans-serif" every single time | 82 curated pairings with ready Google Fonts imports |
+| **Accessibility** | Mentioned only if you ask | 105 UX rules enforced, WCAG AA contrast checked pre-delivery |
+| **Anti-patterns** | Reproduced happily | 164 industry rules say explicitly what *not* to do |
 | **Consistency across sessions** | Starts from scratch every time | `--persist` writes a `design-system/MASTER.md` the agent reads next session |
 | **Cost** | Tokens spent re-explaining your design taste | Local CSV lookup, zero API calls |
 
@@ -224,25 +230,23 @@ uipro uninstall --global    # Remove the global install
 
 Plenty of design tools *say* they're accessible. Here it's a test that fails the build.
 
-Every one of the 192 color palettes is checked in CI on every push:
+Every one of the 195 color palettes is checked in CI on every push:
 
 | Check | Threshold | Status |
 |---|---|---|
-| Body text (`Background`/`Foreground`) | 4.5:1 — WCAG AA | ✅ all 192 palettes |
-| Card text (`Card`/`Card Foreground`) | 4.5:1 — WCAG AA | ✅ all 192 palettes |
-| Component text (`On Primary`, `On Secondary`, `On Accent`, `On Destructive`) | 3:1 — WCAG 1.4.11 | ✅ all 192 palettes |
+| Body text (`Background`/`Foreground`) | 4.5:1 — WCAG AA | ✅ all 195 palettes |
+| Card text (`Card`/`Card Foreground`) | 4.5:1 — WCAG AA | ✅ all 195 palettes |
+| Component text (`On Primary`, `On Secondary`, `On Accent`, `On Destructive`) | 4.5:1 — WCAG AA | ✅ all 195 palettes |
 | Every color is a valid hex or `rgba()` | — | ✅ enforced |
 | Borders are never invisible against their background | — | ✅ enforced |
 
-This surfaced 14 palettes shipping white text on mid-tone backgrounds at ratios as low as **2.28:1** — below even the large-text floor. They're fixed, and the test now prevents a regression.
+This surfaced 14 palettes shipping white text on mid-tone backgrounds at ratios as low as **2.28:1** — below even the large-text floor. They're fixed, every component text pair now clears 4.5:1, and the test prevents a regression.
 
-The wider suite — **192 tests** — also covers CSV structural integrity (ragged rows, duplicate columns, sequential IDs, shared stack schema), search behaviour across all 12 domains and 22 stacks, design-system generation, and consistency between the numbers in these docs and the actual database.
+The wider suite — **231 tests** — also covers CSV structural integrity (ragged rows, duplicate columns, sequential IDs, shared stack schema), search behaviour across all 12 domains and 29 stacks, design-system generation, and consistency between the numbers in these docs and the actual database.
 
 ```bash
 pip install pytest && pytest        # run it yourself
 ```
-
-Raising every component pair to the full 4.5:1 is [the top roadmap item](ROADMAP.md) and a great contribution.
 
 ---
 
@@ -257,11 +261,11 @@ Raising every component pair to the full 4.5:1 is [the top roadmap item](ROADMAP
                               ▼
 ┌─────────────────────────────────────────────────────────────────┐
 │  2. MULTI-DOMAIN SEARCH (5 parallel searches)                   │
-│     • Product type matching (192 categories)                    │
+│     • Product type matching (195 categories)                    │
 │     • Style recommendations (84 styles)                         │
-│     • Color palette selection (192 palettes)                    │
+│     • Color palette selection (195 palettes)                    │
 │     • Landing page patterns (34 patterns)                       │
-│     • Typography pairing (74 font combinations)                 │
+│     • Typography pairing (82 font combinations)                 │
 └─────────────────────────────────────────────────────────────────┘
                               │
                               ▼
@@ -281,7 +285,7 @@ Raising every component pair to the full 4.5:1 is [the top roadmap item](ROADMAP
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-### 161 industry-specific reasoning rules
+### 164 industry-specific reasoning rules
 
 | Category | Examples |
 |----------|----------|
@@ -303,12 +307,12 @@ Each rule carries a recommended layout pattern, style priority, color mood, typo
 ## Features
 
 - **84 UI styles** — Glassmorphism, Claymorphism, Minimalism, Brutalism, Neumorphism, Bento Grid, Dark Mode, AI-Native UI, and more
-- **192 color palettes** — industry-specific, aligned 1:1 with the 192 product types
-- **74 font pairings** — curated typography combinations with Google Fonts imports
+- **195 color palettes** — industry-specific, aligned 1:1 with the 195 product types
+- **82 font pairings** — curated typography combinations with Google Fonts imports
 - **25 chart types** — recommendations for dashboards and analytics, with library picks
-- **22 tech stacks** — stack-specific implementation guidelines
-- **99 UX guidelines** — best practices, anti-patterns, and accessibility rules
-- **161 reasoning rules** — industry-specific design system generation
+- **29 tech stacks** — stack-specific implementation guidelines
+- **105 UX guidelines** — best practices, anti-patterns, and accessibility rules
+- **164 reasoning rules** — industry-specific design system generation
 - **16 GSAP motion presets** — hover, scroll reveal, stagger, page transition, parallax, loading
 - **105 icon entries** — Phosphor, Heroicons and Lucide recommendations with import code
 - **Design dials** — bias output with `--variance`, `--motion` and `--density` flags
@@ -451,15 +455,16 @@ Each rule carries a recommended layout pattern, style priority, color mood, typo
 | Category | Stacks |
 |----------|--------|
 | **Web (HTML)** | HTML + Tailwind (default) |
-| **React ecosystem** | React, Next.js, shadcn/ui |
+| **React ecosystem** | React, Next.js, Remix (React Router), shadcn/ui |
 | **Vue ecosystem** | Vue, Nuxt.js, Nuxt UI |
 | **Angular** | Angular |
+| **.NET web** | Blazor |
 | **PHP** | Laravel (Blade, Livewire, Inertia.js) |
-| **Other web** | Svelte, Astro, Three.js |
+| **Other web** | Svelte, Astro, Three.js, Solid, Qwik, Lit |
 | **Desktop** | JavaFX, WPF, WinUI 3, Avalonia, Uno Platform, UWP |
 | **iOS** | SwiftUI |
 | **Android** | Jetpack Compose |
-| **Cross-platform** | React Native, Flutter |
+| **Cross-platform** | React Native, Flutter, Ionic, Kotlin Multiplatform |
 
 Mention your stack in the prompt, or let it default to HTML + Tailwind.
 
@@ -600,16 +605,15 @@ Pick anything from this list, open a PR — no need to ask permission first.
 
 | Area | What's needed | Difficulty |
 |------|---------------|------------|
-| 🎨 **UI styles** | Document the 17 styles in `styles.csv` not yet in the README tables | 🟢 Beginner |
-| 🌈 **Color palettes** | Palettes for underserved industries: agriculture, logistics, public sector, education | 🟢 Beginner |
-| 🔤 **Font pairings** | Non-Latin script pairings — CJK, Arabic, Devanagari, Cyrillic | 🟢 Beginner |
-| 🏭 **Industry rules** | Any industry not in the 161: nonprofits, gov services, marketplaces, hardware | 🟢 Beginner |
-| ♿ **UX guidelines** | WCAG 2.2 additions, cognitive accessibility, screen-reader patterns | 🟡 Intermediate |
-| 🌍 **Translations** | `README.[lang].md` in your language — Spanish, French, German, Japanese, Portuguese, Hindi | 🟢 Beginner |
+| 🌈 **Color palettes** | Palettes for underserved industries: logistics, public sector, education | 🟢 Beginner |
+| 🔤 **Font pairings** | More non-Latin pairings — Arabic, Devanagari, Cyrillic, plus native review of the CJK set | 🟢 Beginner |
+| 🏭 **Industry rules** | Any industry not in the 164: nonprofits, gov services, marketplaces, hardware | 🟢 Beginner |
+| ♿ **UX guidelines** | Cognitive accessibility, focus appearance, screen-reader patterns | 🟡 Intermediate |
+| 🌍 **Translations** | Native review and expansion of the existing partial translations, or a new `README.[lang].md` | 🟢 Beginner |
 | 📚 **Docs & examples** | Real before/after examples of the skill improving a page | 🟢 Beginner |
-| 🧱 **New tech stacks** | Solid, Qwik, Remix, Blazor, Ionic, Lit, Kotlin Multiplatform | 🟡 Intermediate |
+| 🧱 **New tech stacks** | Any framework not listed above, or deeper guidelines for Solid, Qwik, Remix, Blazor, Ionic, Lit and Kotlin Multiplatform | 🟡 Intermediate |
 | ✨ **GSAP presets** | More motion tiers, Framer Motion / Motion One equivalents | 🟡 Intermediate |
-| 🔍 **Search engine** | Ranking quality, synonym handling, typo tolerance in `core.py` | 🔴 Advanced |
+| 🔍 **Search engine** | Ranking quality and synonym handling in `core.py` | 🔴 Advanced |
 | 🖥️ **CLI** | New assistant targets, better `uipro init` diagnostics | 🟡 Intermediate |
 | 🧪 **Tests** | Coverage for `search.py` domains and CLI e2e paths | 🟡 Intermediate |
 
@@ -633,7 +637,7 @@ A skill is a folder of instructions and data that [Claude Code](https://claude.c
 
 ### Which Claude skill is best for UI/UX design?
 
-This one is the most complete open-source option: 84 UI styles, 192 color palettes, 74 font pairings, 99 UX guidelines and 161 industry reasoning rules, all searchable offline. It's MIT licensed, has no paid tier, and works in 19 AI coding assistants — not just Claude Code.
+This one is the most complete open-source option: 84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines and 164 industry reasoning rules, all searchable offline. It's MIT licensed, has no paid tier, and works in 19 AI coding assistants — not just Claude Code.
 
 ### Does this work with Cursor and Windsurf too?
 

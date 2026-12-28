@@ -2,7 +2,7 @@
 
 Bu açık kaynaklı beceri, yapay zekâ kodlama asistanlarının bir ürün fikrinden tutarlı bir arayüz ve tasarım sistemi çıkarmasına yardımcı olur. Modelin her projede aynı renkleri ve bileşenleri seçmesi yerine, projenin türüne uygun tasarım kararlarını yerel bir veritabanından önerir.
 
-Veritabanında **84 arayüz stili, 192 renk paleti, 74 yazı tipi eşleşmesi, 99 kullanıcı deneyimi kılavuzu, 161 sektöre özel tasarım kuralı ve 25 grafik türü** bulunur. Beceri **22 teknoloji yığınını** destekler. Arama araçları yerelde çalışır; API anahtarı gerekmez.
+Veritabanında **84 arayüz stili, 195 renk paleti, 82 yazı tipi eşleşmesi, 105 kullanıcı deneyimi kılavuzu, 164 sektöre özel tasarım kuralı ve 25 grafik türü** bulunur. Beceri **29 teknoloji yığınını** destekler. Arama araçları yerelde çalışır; API anahtarı gerekmez.
 
 > Bu, kurulum ve ilk kullanım bölümlerini kapsayan kısmi bir Türkçe çeviridir. Tabloların, diğer örneklerin ve sorun giderme bölümünün tamamı [İngilizce README'de](README.md) bulunur. [简体中文](README.zh.md) sürümü de mevcut.
 

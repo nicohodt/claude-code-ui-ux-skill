@@ -15,7 +15,7 @@ Google's title tag for a GitHub repo is `GitHub - owner/repo: <repo description>
 **Description** — paste exactly:
 
 ```
-The open-source Claude skill for UI/UX design. 84 UI styles, 192 color palettes, 74 font pairings, 99 UX guidelines & 161 industry rules across 22 stacks. Works with Claude Code, Cursor & Windsurf.
+The open-source Claude skill for UI/UX design. 84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines & 164 industry rules across 29 stacks. Works with Claude Code, Cursor & Windsurf.
 ```
 
 **Website** — `https://nicohodt.github.io/claude-code-ui-ux-skill/`
@@ -43,7 +43,7 @@ github-copilot  hacktoberfest  good-first-issue
 
 This is the image that appears when the repo is shared on X, LinkedIn, Reddit, Hacker News and Slack — it directly affects click-through, which affects ranking.
 
-Put the repo name, the tagline *"The Claude skill that makes AI-generated UI actually good"*, and the headline numbers (84 styles · 192 palettes · 161 rules) on it.
+Put the repo name, the tagline *"The Claude skill that makes AI-generated UI actually good"*, and the headline numbers (84 styles · 195 palettes · 164 rules) on it.
 
 Also add a real screenshot to the repo and reference it from `README.md`:
 

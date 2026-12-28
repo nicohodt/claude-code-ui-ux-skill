@@ -33,8 +33,8 @@ Every number below is checked by the test suite (`tests/test_advertised_counts.p
 | **License** | MIT |
 | **Language** | Python (standard library only — zero runtime dependencies) + TypeScript CLI |
 | **Distribution** | npm (`ui-ux-pro-max-cli`), Claude Code plugin marketplace, and 19 assistant integrations |
-| **Database** | 84 UI styles · 192 color palettes · 192 product types · 74 font pairings · 99 UX guidelines · 161 industry reasoning rules · 105 icon entries · 25 chart types · 16 GSAP motion presets · 22 tech-stack guides |
-| **Tests** | 192 tests across data integrity, WCAG contrast, search behaviour and docs/data consistency |
+| **Database** | 84 UI styles · 195 color palettes · 195 product types · 82 font pairings · 105 UX guidelines · 164 industry reasoning rules · 105 icon entries · 25 chart types · 16 GSAP motion presets · 22 tech-stack guides |
+| **Tests** | 231 tests across data integrity, WCAG contrast, search behaviour and docs/data consistency |
 | **CI** | Python 3.9/3.11/3.13 on Linux, 3.13 on macOS and Windows; CSV validation; domain and stack smoke tests; CLI typecheck, build and end-to-end install; Playwright e2e |
 | **Docs** | English + Simplified Chinese README, contributing guide, roadmap, support policy, security policy, code of conduct |
 | **Privacy** | Fully offline at query time. No API keys, no telemetry, no network calls. |
@@ -42,13 +42,13 @@ Every number below is checked by the test suite (`tests/test_advertised_counts.p
 ### Answers to questions these forms usually ask
 
 **What problem does it solve?**
-AI coding assistants generate plausible components but have no basis for design decisions, so they converge on one look — the purple-gradient hero, one typeface at every size, missing focus states, unchecked contrast. This project supplies the missing layer: an offline, searchable database of design rules plus 161 industry-specific reasoning rules that state explicitly what *not* to do for a given product type, and a pre-delivery checklist covering contrast, focus states, touch targets and reduced motion.
+AI coding assistants generate plausible components but have no basis for design decisions, so they converge on one look — the purple-gradient hero, one typeface at every size, missing focus states, unchecked contrast. This project supplies the missing layer: an offline, searchable database of design rules plus 164 industry-specific reasoning rules that state explicitly what *not* to do for a given product type, and a pre-delivery checklist covering contrast, focus states, touch targets and reduced motion.
 
 **Why does it matter?**
 Accessibility defects introduced by AI-generated UI scale with the tooling's adoption. This project encodes WCAG requirements as data an assistant consults automatically rather than guidance a developer must remember to ask for — and it enforces those requirements in CI, so the accessibility claim is verified rather than asserted.
 
 **How would credits be used?**
-Concretely, against the [roadmap](../ROADMAP.md): raising all 192 palettes from the 3:1 floor to full WCAG AA 4.5:1; adding non-Latin typography (CJK, Arabic, Devanagari, Cyrillic), which currently makes the tool markedly worse outside English-language products; expanding the 161 industry rules; and building an honest benchmark that measures whether the skill actually improves generated UI rather than assuming it does.
+Concretely, against the [roadmap](../ROADMAP.md): adding more non-Latin typography (Arabic, Devanagari, Cyrillic) alongside the CJK pairings; expanding the 164 industry rules; and building an honest benchmark that measures whether the skill actually improves generated UI rather than assuming it does.
 
 **What is the maintenance situation?**
 Single maintainer, actively seeking contributors. Contribution is deliberately low-friction: the design database is CSV editable in the browser, there is no CLA, and the project commits to a first response on any issue or PR within 48 hours.

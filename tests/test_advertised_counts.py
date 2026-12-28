@@ -75,11 +75,11 @@ def test_counted_files_are_non_empty(label: str, filename: str) -> None:
     assert row_count(filename) > 0, f"{filename} is empty"
 
 
-def test_stack_count_is_22() -> None:
-    """22 stacks is advertised in every manifest and both READMEs."""
+def test_stack_count_is_29() -> None:
+    """29 stacks is advertised in every manifest and both READMEs."""
     stacks = sorted(STACKS_DIR.glob("*.csv"))
-    assert len(stacks) == 22, (
-        f"expected 22 stack files, found {len(stacks)}: {[p.stem for p in stacks]}"
+    assert len(stacks) == 29, (
+        f"expected 29 stack files, found {len(stacks)}: {[p.stem for p in stacks]}"
     )
 
 
@@ -102,6 +102,37 @@ def test_documented_counts_match_the_database(doc: str) -> None:
                 )
 
     assert not mismatches, "\n".join(mismatches)
+
+
+TRANSLATIONS = sorted(
+    p.name for p in REPO_ROOT.glob("README.*.md") if p.name != "README.zh.md"
+)
+
+
+@pytest.mark.parametrize("doc", TRANSLATIONS)
+def test_translated_readme_states_current_counts(doc: str) -> None:
+    """Translations phrase counts differently, so check the numbers themselves.
+
+    The intro paragraph with the bold headline figures must hold every current
+    count, and the page must be linked from the English and Chinese READMEs.
+    """
+    text = (REPO_ROOT / doc).read_text(encoding="utf-8")
+    bold = " ".join(re.findall(r"\*\*(.+?)\*\*", text, flags=re.DOTALL))
+    found = {int(n) for n in re.findall(r"\d+", bold)}
+    expected = {
+        row_count(name)
+        for name in (
+            "styles.csv",
+            "colors.csv",
+            "typography.csv",
+            "ux-guidelines.csv",
+            "ui-reasoning.csv",
+            "charts.csv",
+        )
+    } | {len(list(STACKS_DIR.glob("*.csv")))}
+    assert expected <= found, f"{doc} is missing {sorted(expected - found)}"
+    for index in ("README.md", "README.zh.md"):
+        assert doc in (REPO_ROOT / index).read_text(encoding="utf-8")
 
 
 def test_at_least_one_doc_states_each_headline_number() -> None:
