@@ -117,3 +117,23 @@ jobs:
           name: playwright-report
           path: cli/playwright-report/
           retention-days: 7
+
+  gallery:
+    name: Gallery build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: gallery/package-lock.json
+
+      - name: Install gallery dependencies
+        working-directory: gallery
+        run: npm ci
+
+      - name: Build
+        working-directory: gallery
+        run: npm run build

@@ -57,7 +57,7 @@ export function StyleDetailModal({ style, onClose }: StyleDetailModalProps) {
       onClick={onClose}
     >
       {/* Backdrop */}
-      <div className="absolute inset-0 bg-black/50 backdrop-blur-sm" />
+      <div className="absolute inset-0 bg-black/50 backdrop-blur-xs" />
 
       {/* Modal container */}
       <div
@@ -201,7 +201,7 @@ export function StyleDetailModal({ style, onClose }: StyleDetailModalProps) {
                           .map((kw, i) => (
                             <span
                               key={i}
-                              className="px-1.5 py-0.5 text-[10px] bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400 rounded"
+                              className="px-1.5 py-0.5 text-[10px] bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400 rounded-sm"
                             >
                               {kw.trim()}
                             </span>

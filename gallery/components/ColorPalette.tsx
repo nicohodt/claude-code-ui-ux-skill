@@ -30,11 +30,11 @@ export function ColorPalette({ colors }: ColorPaletteProps) {
         <div key={`${color}-${i}`} className="group relative">
           <button
             onClick={() => copyColor(color, i)}
-            className="w-6 h-6 rounded-full border border-gray-200 dark:border-gray-700 transition-transform hover:scale-125 focus:outline-none focus:ring-2 focus:ring-blue-400"
+            className="w-6 h-6 rounded-full border border-gray-200 dark:border-gray-700 transition-transform hover:scale-125 focus:outline-hidden focus:ring-2 focus:ring-blue-400"
             style={{ backgroundColor: color }}
             title={color}
           />
-          <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-1 px-1.5 py-0.5 text-[10px] font-mono bg-gray-900 text-white rounded opacity-0 group-hover:opacity-100 pointer-events-none transition-opacity whitespace-nowrap z-10">
+          <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-1 px-1.5 py-0.5 text-[10px] font-mono bg-gray-900 text-white rounded-sm opacity-0 group-hover:opacity-100 pointer-events-none transition-opacity whitespace-nowrap z-10">
             {copiedIdx === i ? "Copied!" : color}
           </div>
         </div>

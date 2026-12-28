@@ -54,7 +54,7 @@ export function StylePreview({ style }: StylePreviewProps) {
           <div className="h-1.5 rounded-full bg-gray-300 dark:bg-gray-600 mb-1.5 w-5/6" />
           <div className="h-1.5 rounded-full bg-gray-300 dark:bg-gray-600 w-2/3" />
           <div
-            className="mt-3 h-6 rounded flex items-center justify-center"
+            className="mt-3 h-6 rounded-sm flex items-center justify-center"
             style={{
               background: accentColor,
               borderRadius: cardStyle.borderRadius
@@ -70,7 +70,7 @@ export function StylePreview({ style }: StylePreviewProps) {
       </div>
 
       {/* Style name overlay */}
-      <div className="absolute bottom-0 left-0 right-0 px-3 py-1.5 bg-gradient-to-t from-black/40 to-transparent">
+      <div className="absolute bottom-0 left-0 right-0 px-3 py-1.5 bg-linear-to-t from-black/40 to-transparent">
         <span className="text-[10px] font-medium text-white/80">
           Preview
         </span>
