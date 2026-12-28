@@ -26,12 +26,12 @@ The open-source Claude skill for UI/UX design. 84 UI styles, 195 color palettes,
 claude-skill  claude-code  claude-code-skill  claude-code-plugin  anthropic
 ui-ux  ui-design  ux-design  design-system  color-palette  typography
 accessibility  wcag  ai-agents  ai-coding-assistant  cursor  windsurf
-github-copilot  hacktoberfest  good-first-issue
+github-copilot  agent-skills  good-first-issue
 ```
 
 `design-tokens` and `developer-tools` were dropped to fit the cap — both are generic enough that the signal is drowned out.
 
-> `hacktoberfest` and `good-first-issue` are contributor-acquisition topics — people browse them specifically looking for projects to contribute to.
+> `good-first-issue` helps contributors find the project. Swap in `hacktoberfest` each October.
 
 **Checkboxes:** enable **Issues**, **Discussions**, **Projects**, **Preserve this repository**, and **Sponsorships** (optional).
 
@@ -43,18 +43,7 @@ github-copilot  hacktoberfest  good-first-issue
 
 This is the image that appears when the repo is shared on X, LinkedIn, Reddit, Hacker News and Slack — it directly affects click-through, which affects ranking.
 
-Put the repo name, the tagline *"The Claude skill that makes AI-generated UI actually good"*, and the headline numbers (84 styles · 195 palettes · 164 rules) on it.
-
-Also add a real screenshot to the repo and reference it from `README.md`:
-
-```markdown
-<p align="center">
-  <img src="docs/assets/design-system-output.png"
-       alt="Claude Code generating a complete design system with colors, typography and a pre-delivery accessibility checklist" width="800">
-</p>
-```
-
-> The previous README pointed at `screenshots/website.png`, which did not exist — that broken image has been removed. Add a real one before re-adding the tag, and keep the alt text descriptive and keyword-bearing.
+Upload [`docs/assets/social-preview.png`](assets/social-preview.png). The Pages site already uses it as its Open Graph image.
 
 ---
 
@@ -65,11 +54,11 @@ Also add a real screenshot to the repo and reference it from `README.md`:
 This publishes [`docs/index.html`](index.html) at `https://nicohodt.github.io/claude-code-ui-ux-skill/`. That page already ships:
 
 - A keyword-targeted `<title>` and meta description
-- Canonical URL and `hreflang` alternates for English/Chinese
+- Canonical URLs
 - Open Graph + Twitter Card tags
-- **JSON-LD structured data**: `SoftwareApplication`, `WebSite`, and an 8-question `FAQPage`
+- **JSON-LD structured data**: `SoftwareApplication`, `WebSite`, and `FAQPage`
 
-The `FAQPage` schema is what makes the listing eligible for FAQ rich results and for surfacing in "People Also Ask" — it's the reason the FAQ wording in `README.md` and `docs/index.html` is kept in sync. If you edit one, edit the other.
+Reference pages for styles, palettes, fonts, UX guidelines and every stack, plus `sitemap.xml` and `llms.txt`, are generated from the CSV files by `python3 scripts/build-docs.py`. A test fails if they are out of date. Keep the FAQ wording in `README.md` and `docs/index.html` in line.
 
 ---
 
@@ -79,7 +68,7 @@ The `FAQPage` schema is what makes the listing eligible for FAQ rich results and
 2. Verify with the HTML-tag method — paste the `<meta name="google-site-verification" ...>` tag into `<head>` in `docs/index.html`.
 3. Submit `https://nicohodt.github.io/claude-code-ui-ux-skill/sitemap.xml`.
 4. Use **URL Inspection → Request indexing** on the Pages URL and the GitHub repo URL.
-5. Check **Enhancements → FAQ** after a week to confirm the structured data validated.
+5. Do the same in [Bing Webmaster Tools](https://www.bing.com/webmasters), which can import the site from Search Console. Bing and ChatGPT were the two largest referrers in December 2026.
 
 > **robots.txt note:** GitHub Pages only honours `robots.txt` at the *user site root* (`nicohodt.github.io/robots.txt`), which comes from a `nicohodt.github.io` repo — not from this project's `/docs`. That's why no `robots.txt` ships here. The sitemap works regardless once submitted directly.
 
@@ -91,9 +80,7 @@ Validate the structured data before requesting indexing:
 
 ## 5. npm listing
 
-`npmjs.com` package pages rank well for tool searches. Already set in `cli/package.json`: a keyword-rich `description`, 25 `keywords`, plus `homepage`, `repository` and `bugs`.
-
-Remaining step: **`cli/README.md` is what npm renders on the package page.** It has been rewritten for this, but confirm it looks right after the next `npm publish`.
+`ui-ux-pro-max-cli` on npm belongs to the original [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) project. To list this version on npm, publish it under a different name.
 
 ---
 

@@ -6,6 +6,8 @@
 
 > यह आंशिक अनुवाद है, जिसमें इंस्टॉल करना और पहली बार इस्तेमाल करना शामिल है। पूरी तालिकाएँ, अन्य उदाहरण और समस्या-समाधान [अंग्रेज़ी README](README.md) में हैं। हिन्दी भाषियों के सुधारों का स्वागत है।
 
+यह प्रोजेक्ट Next Level Builder के [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) पर आधारित है। npm का `ui-ux-pro-max-cli` पैकेज मूल प्रोजेक्ट का है। यह संस्करण प्लगइन कैटलॉग या `npx skills add nicohodt/claude-code-ui-ux-skill --skill ui-ux-pro-max` से इंस्टॉल करें।
+
 ## जल्दी शुरू करें
 
 ### Claude Code के प्लगइन कैटलॉग से इंस्टॉल करें

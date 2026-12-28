@@ -1,0 +1,22 @@
+# Claude Code UI/UX Skill
+
+> Open-source agent skill that gives Claude Code, Cursor, Windsurf and other coding agents a searchable offline database of UI design rules. MIT licensed. Based on UI UX Pro Max by Next Level Builder (https://github.com/nextlevelbuilder/ui-ux-pro-max-skill).
+
+It contains 84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines, 164 industry reasoning rules and guidelines for 29 tech stacks. Text contrast in every palette is tested at WCAG AA 4.5:1. Search runs locally on the Python standard library with no API key.
+
+Install in Claude Code: `/plugin marketplace add nicohodt/claude-code-ui-ux-skill` and then `/plugin install ui-ux-pro-max@claude-code-ui-ux-skill`
+Install in other agents: `npx skills add nicohodt/claude-code-ui-ux-skill --skill ui-ux-pro-max`
+
+## Docs
+
+- [README](https://raw.githubusercontent.com/nicohodt/claude-code-ui-ux-skill/main/README.md): features, installation and usage
+- [Contributing](https://raw.githubusercontent.com/nicohodt/claude-code-ui-ux-skill/main/CONTRIBUTING.md): how to add a style, palette or stack
+- [Source code](https://github.com/nicohodt/claude-code-ui-ux-skill)
+
+## Reference
+
+- [UI styles](https://nicohodt.github.io/claude-code-ui-ux-skill/ui-styles/)
+- [Color palettes](https://nicohodt.github.io/claude-code-ui-ux-skill/color-palettes/)
+- [Font pairings](https://nicohodt.github.io/claude-code-ui-ux-skill/font-pairings/)
+- [UX guidelines](https://nicohodt.github.io/claude-code-ui-ux-skill/ux-guidelines/)
+- [Tech stack guidelines](https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/)

@@ -6,6 +6,8 @@ La base contient **84 styles d'interface, 195 palettes de couleurs, 82 associati
 
 > Cette traduction partielle couvre l'installation et les premiers pas. Les tableaux complets, d'autres exemples et le dépannage se trouvent dans le [README en anglais](README.md). Les corrections de locuteurs natifs sont les bienvenues.
 
+Ce projet est basé sur [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) de Next Level Builder. Le paquet npm `ui-ux-pro-max-cli` appartient au projet d'origine. Pour installer cette version, utilisez le catalogue de plugins ou `npx skills add nicohodt/claude-code-ui-ux-skill --skill ui-ux-pro-max`.
+
 ## Démarrage rapide
 
 ### Installer depuis le catalogue de plugins de Claude Code

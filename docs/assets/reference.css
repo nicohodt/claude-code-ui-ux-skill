@@ -1,0 +1,25 @@
+:root { color-scheme: light dark; --bg: #fff; --fg: #17181c; --muted: #5b6270; --line: #dfe3ea; --code: #f1f3f7; --accent: #4f46e5; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0e1014; --fg: #e9ecf2; --muted: #a3abba; --line: #2b303a; --code: #191d25; --accent: #a5a0ff; } }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0 1.25rem 4rem; background: var(--bg); color: var(--fg); font: 1rem/1.6 system-ui, sans-serif; }
+nav, main, footer { max-width: 76ch; margin: 0 auto; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+nav a { display: inline-block; padding: .4rem 0; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.15; margin: 2.5rem 0 .75rem; }
+.lead { color: var(--muted); font-size: 1.1rem; }
+section { padding: 1.5rem 0; border-top: 1px solid var(--line); content-visibility: auto; contain-intrinsic-size: auto 20rem; }
+h2 { font-size: 1.2rem; margin: 0 0 .5rem; }
+dl { display: grid; grid-template-columns: 8rem 1fr; gap: .25rem 1rem; margin: 0; }
+dt { color: var(--muted); }
+dd { margin: 0; overflow-wrap: anywhere; }
+section p { margin: .5rem 0; }
+pre { margin: .25rem 0 .75rem; padding: .75rem; background: var(--code); border-radius: 6px; overflow-x: auto; }
+code { font: .875rem/1.5 ui-monospace, Menlo, Consolas, monospace; }
+.sws { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .5rem 1rem; margin: 0; padding: 0; list-style: none; }
+.sw { display: inline-block; width: 1.5rem; height: 1.5rem; margin-right: .5rem; border: 1px solid var(--line); border-radius: 4px; vertical-align: middle; }
+.list { columns: 2 16rem; padding-left: 1.25rem; }
+.list li { padding: .3rem 0; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); }
+@media (max-width: 34rem) { dl { grid-template-columns: 1fr; } dd { margin-bottom: .5rem; } }

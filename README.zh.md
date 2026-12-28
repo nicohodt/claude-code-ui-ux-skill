@@ -4,6 +4,8 @@
 
 专为 **[Claude Code](https://claude.com/product/claude-code)** 打造，同时兼容 Cursor、Windsurf、GitHub Copilot、Codex、Gemini CLI 等 19 款 AI 编程助手。
 
+本项目基于 Next Level Builder 的 [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)，原始数据库、搜索引擎和 CLI 均由其创建。npm 上的 `ui-ux-pro-max-cli` 由原项目发布，安装的是原版技能；要安装本版本，请使用插件市场或 `npx skills add nicohodt/claude-code-ui-ux-skill --skill ui-ux-pro-max`。
+
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.md">🇺🇸 English</a> |
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.zh.md">🇨🇳 简体中文</a> |
@@ -17,7 +19,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/releases"><img src="https://img.shields.io/github/v/release/nicohodt/claude-code-ui-ux-skill?style=for-the-badge&color=blue" alt="最新版本"></a>
   <img src="https://img.shields.io/badge/推理规则-164-green?style=for-the-badge" alt="164 条推理规则">
   <img src="https://img.shields.io/badge/UI_风格-84-purple?style=for-the-badge" alt="84 种 UI 风格">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nicohodt/claude-code-ui-ux-skill?style=for-the-badge&color=green" alt="MIT 许可证"></a>
@@ -25,13 +26,12 @@
 
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/nicohodt/claude-code-ui-ux-skill/tests.yml?branch=main&style=flat-square&label=tests" alt="测试状态"></a>
-  <img src="https://img.shields.io/badge/自动化测试-231-brightgreen?style=flat-square" alt="231 个自动化测试">
+  <img src="https://img.shields.io/badge/自动化测试-235-brightgreen?style=flat-square" alt="235 个自动化测试">
   <img src="https://img.shields.io/badge/WCAG-CI_强制校验-success?style=flat-square" alt="CI 强制校验 WCAG 对比度">
   <img src="https://img.shields.io/badge/依赖-0-success?style=flat-square" alt="零 Python 运行时依赖">
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/ui-ux-pro-max-cli"><img src="https://img.shields.io/npm/v/ui-ux-pro-max-cli?style=flat-square&logo=npm&label=CLI" alt="npm 版本"></a>
   <a href="https://www.npmjs.com/package/ui-ux-pro-max-cli"><img src="https://img.shields.io/npm/dm/ui-ux-pro-max-cli?style=flat-square&label=downloads" alt="npm 月下载量"></a>
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><img src="https://img.shields.io/github/issues/nicohodt/claude-code-ui-ux-skill/good%20first%20issue?style=flat-square&color=7057ff&label=新手友好任务" alt="新手友好任务"></a>
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/graphs/contributors"><img src="https://img.shields.io/github/contributors/nicohodt/claude-code-ui-ux-skill?style=flat-square&label=贡献者" alt="贡献者"></a>
@@ -222,7 +222,7 @@ uipro uninstall --global    # 卸载全局安装
 
 这项校验发现了 14 套在中间色调上使用白色文字的配色，最低对比度仅 **2.28:1** —— 低于大号文字的底线。它们已被修复，所有组件文字现在都达到 4.5:1，测试也确保不会再次退化。
 
-完整测试套件共 **231 个测试**，还覆盖 CSV 结构完整性（残缺行、重复列、序号连续性、技术栈统一 schema）、全部 12 个检索域与 29 个技术栈的搜索行为、设计系统生成，以及文档中的数字与实际数据库的一致性。
+完整测试套件共 **235 个测试**，还覆盖 CSV 结构完整性（残缺行、重复列、序号连续性、技术栈统一 schema）、全部 12 个检索域与 29 个技术栈的搜索行为、设计系统生成，以及文档中的数字与实际数据库的一致性。
 
 ```bash
 pip install pytest && pytest        # 你可以自己运行
@@ -585,7 +585,7 @@ gh pr create
 
 ### 哪个 Claude 技能最适合做 UI/UX 设计？
 
-本项目是目前最完整的开源选项：84 种 UI 风格、195 套配色、82 组字体配对、105 条 UX 指南、164 条行业推理规则，全部可离线检索。MIT 许可、没有付费版，并且支持 19 款 AI 编程助手 —— 不只是 Claude Code。
+取决于你的需求。如果你想要一个可检索的大型参考库，本项目很合适：84 种 UI 风格、195 套配色、82 组字体配对、105 条 UX 指南、164 条行业推理规则，全部可离线检索。MIT 许可、没有付费版，并且支持 19 款 AI 编程助手 —— 不只是 Claude Code。
 
 ### 支持 Cursor 和 Windsurf 吗？
 
