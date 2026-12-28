@@ -14,6 +14,9 @@
   "bin": {
     "uipro": "dist/index.js"
   },
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "files": [
     "dist",
     "assets"

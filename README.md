@@ -202,7 +202,7 @@ uipro uninstall             # Remove the skill (auto-detects platform)
 uipro uninstall --global    # Remove the global install
 ```
 
-**Prerequisites:** Python 3.x, standard library only — the search scripts install nothing and make no network calls. Check with `python3 --version`; install from [python.org](https://www.python.org/downloads/) or your package manager if missing. These steps are for **you, the human** — AI agents using this skill are instructed never to install software on your machine.
+**Prerequisites:** Node.js 22.12+ if you install with the CLI, and Python 3.x — standard library only, so the search scripts install nothing and make no network calls. Check with `python3 --version`; install from [python.org](https://www.python.org/downloads/) or your package manager if missing. These steps are for **you, the human** — AI agents using this skill are instructed never to install software on your machine.
 
 ---
 
