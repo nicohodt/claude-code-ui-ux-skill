@@ -108,6 +108,13 @@ STACK_CONFIG = {
     "avalonia":         {"file": "stacks/avalonia.csv"},
     "uno":              {"file": "stacks/uno.csv"},
     "uwp":              {"file": "stacks/uwp.csv"},
+    "solid":           {"file": "stacks/solid.csv"},
+    "qwik":            {"file": "stacks/qwik.csv"},
+    "remix":           {"file": "stacks/remix.csv"},
+    "blazor":          {"file": "stacks/blazor.csv"},
+    "ionic":           {"file": "stacks/ionic.csv"},
+    "lit":             {"file": "stacks/lit.csv"},
+    "kotlin-multiplatform": {"file": "stacks/kotlin-multiplatform.csv"},
 }
 
 # Common columns for all stacks

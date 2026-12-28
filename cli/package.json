@@ -1,7 +1,7 @@
 {
   "name": "ui-ux-pro-max-cli",
   "version": "2.5.0",
-  "description": "Install the open-source Claude Code UI/UX skill (UI/UX Pro Max) in any project — 84 UI styles, 192 color palettes, 74 font pairings, 99 UX guidelines and 22 stack guides for Claude Code, Cursor, Windsurf, Copilot, Codex and Gemini CLI.",
+  "description": "Install the open-source Claude Code UI/UX skill (UI/UX Pro Max) in any project — 84 UI styles, 195 color palettes, 82 font pairings, 105 UX guidelines and 29 stack guides for Claude Code, Cursor, Windsurf, Copilot, Codex and Gemini CLI.",
   "type": "module",
   "homepage": "https://github.com/nicohodt/claude-code-ui-ux-skill#readme",
   "repository": {

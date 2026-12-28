@@ -61,9 +61,9 @@ def test_every_stack_returns_results(core) -> None:
     assert not empty, f"stacks returning no results: {empty}"
 
 
-def test_all_22_stacks_are_registered(core) -> None:
-    assert len(core.AVAILABLE_STACKS) == 22, (
-        f"expected 22 advertised stacks, found {len(core.AVAILABLE_STACKS)}: "
+def test_all_29_stacks_are_registered(core) -> None:
+    assert len(core.AVAILABLE_STACKS) == 29, (
+        f"expected 29 advertised stacks, found {len(core.AVAILABLE_STACKS)}: "
         f"{core.AVAILABLE_STACKS}"
     )
 

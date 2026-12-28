@@ -12,21 +12,18 @@ These are concrete, scoped, and unblocked.
 
 | Item | Why | Difficulty |
 |---|---|---|
-| **Raise all component text pairs to 4.5:1** | The 192 palettes clear the 3:1 floor enforced by `tests/test_wcag_contrast.py`, and body text clears 4.5:1 everywhere. The `On Primary` / `On Secondary` / `On Accent` pairs sit between the two. Raising them to full AA and tightening the test is the single highest-value accessibility contribution available. | 🟡 |
-| **Document the remaining UI styles in the README tables** | `styles.csv` holds 84 styles; the README tables name 67. | 🟢 |
-| **Color palettes for underserved industries** | Agriculture, logistics, public sector, education, non-profit. | 🟢 |
-| **Non-Latin font pairings** | CJK, Arabic, Devanagari, Cyrillic. Currently every pairing is Latin-first, which makes the skill markedly worse outside English-language products. | 🟢 |
-| **Industry rules beyond the current 161** | Government services, marketplaces, hardware/IoT, education. | 🟢 |
-| **README translations** | Spanish, French, German, Japanese, Portuguese, Hindi. | 🟢 |
-| **WCAG 2.2 guidelines** | `ux-guidelines.csv` predates 2.2; target size, focus appearance, and dragging movements are missing. | 🟡 |
-| **New tech stacks** | Solid, Qwik, Remix, Blazor, Ionic, Lit, Kotlin Multiplatform. One CSV file each, following the shared schema enforced by `tests/test_data_integrity.py`. | 🟡 |
+| **Color palettes for underserved industries** | Logistics, public sector, education, non-profit. | 🟢 |
+| **Non-Latin font pairings** | Arabic, Devanagari and Cyrillic are still missing. CJK is covered by 8 pairings that would benefit from native review. | 🟢 |
+| **Industry rules beyond the current 164** | Government services, marketplaces, hardware/IoT, education. | 🟢 |
+| **README translations** | Partial translations exist in seven languages. Native review, fuller coverage and new languages are all welcome. | 🟢 |
+| **New tech stacks** | Any framework beyond the 29 covered today. One CSV file each, following the shared schema enforced by `tests/test_data_integrity.py`. | 🟡 |
 
 ## Next — designed, not started
 
 | Item | Notes |
 |---|---|
 | **Motion presets beyond GSAP** | Framer Motion / Motion One equivalents for the 16 existing tiers, so the motion data isn't locked to one library. |
-| **Search quality: synonyms and typo tolerance** | BM25 currently misses near-misses (`glassmorphis` returns nothing). A synonym table plus edit-distance fallback in `core.py`. 🔴 |
+| **Search quality: synonyms** | Single-typo queries now recover. A synonym table would help queries that use different words for the same idea. 🔴 |
 | **Contrast checking inside the generator** | The database is verified in CI, but `design_system.py` doesn't re-check contrast when it composes a palette with a style override. |
 | **Per-style example galleries** | Real before/after pages, screenshotted, to make style selection concrete. |
 | **Dark-mode palette variants** | Several palettes are dark-first today; a systematic light/dark pair per product type would be better. |

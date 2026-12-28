@@ -36,7 +36,7 @@ python3 src/ui-ux-pro-max/scripts/search.py "<query>" --design-system --variance
 ```bash
 python3 src/ui-ux-pro-max/scripts/search.py "<query>" --stack <stack>
 ```
-Available stacks: `html-tailwind` (default), `react`, `nextjs`, `astro`, `vue`, `nuxtjs`, `nuxt-ui`, `svelte`, `swiftui`, `react-native`, `flutter`, `shadcn`, `jetpack-compose`, `threejs`, `angular`, `laravel`, `javafx`, `wpf`, `winui`, `avalonia`, `uno`, `uwp`
+Available stacks: `html-tailwind` (default), `react`, `nextjs`, `astro`, `vue`, `nuxtjs`, `nuxt-ui`, `svelte`, `swiftui`, `react-native`, `flutter`, `shadcn`, `jetpack-compose`, `threejs`, `angular`, `laravel`, `javafx`, `wpf`, `winui`, `avalonia`, `uno`, `uwp`, `solid`, `qwik`, `remix`, `blazor`, `ionic`, `lit`, `kotlin-multiplatform`
 
 ## Architecture
 
@@ -137,7 +137,7 @@ When modifying files:
 
 ```bash
 pip install pytest
-pytest                     # 192 tests; config lives in pytest.ini
+pytest                     # 231 tests; config lives in pytest.ini
 ```
 
 Tests live in `tests/` at the repo root and run against the **source of truth**
@@ -145,8 +145,8 @@ Tests live in `tests/` at the repo root and run against the **source of truth**
 
 - `test_data_integrity.py` — ragged rows, duplicate columns, sequential `No`
   identifiers, the shared 10-column stack schema, severity vocabularies
-- `test_wcag_contrast.py` — 4.5:1 for body text, 3:1 for component text, across
-  all 192 palettes. **This is the project's core promise; do not weaken these
+- `test_wcag_contrast.py` — 4.5:1 for body and component text, across
+  all 195 palettes. **This is the project's core promise; do not weaken these
   thresholds to make a palette pass — fix the palette.**
 - `test_search_engine.py` — every domain and stack returns results, design
   system generation, CLI JSON output

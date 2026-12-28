@@ -20,7 +20,8 @@ Format:
 - [@username](https://github.com/username) — what you contributed
 -->
 
-_Be the first. Add yourself in your PR._
+- [@alphan3231](https://github.com/alphan3231) — raised component text in all palettes to WCAG AA, documented the 17 mobile styles, Turkish quickstart
+- [@jeremyjpj0916](https://github.com/jeremyjpj0916) — typo recovery in the search engine
 
 ## How to get on this list
 

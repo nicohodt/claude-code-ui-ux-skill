@@ -5,7 +5,7 @@
 # by a botched merge).
 #
 # Usage:  scripts/smoke-stacks.sh [query]
-# Env:    EXPECTED_STACK_COUNT — default 22. Bump deliberately when adding
+# Env:    EXPECTED_STACK_COUNT — default 29. Bump deliberately when adding
 #         or removing a stack so accidental drift still fails loudly.
 #
 # Exit codes:
@@ -20,7 +20,7 @@ SCRIPTS_DIR="$REPO_ROOT/src/ui-ux-pro-max/scripts"
 SEARCH="$SCRIPTS_DIR/search.py"
 
 QUERY="${1:-performance}"
-EXPECTED_COUNT="${EXPECTED_STACK_COUNT:-22}"
+EXPECTED_COUNT="${EXPECTED_STACK_COUNT:-29}"
 
 if [ ! -f "$SEARCH" ]; then
   echo "FAIL: search.py not found at $SEARCH" >&2
