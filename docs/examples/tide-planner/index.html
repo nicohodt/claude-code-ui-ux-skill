@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tide planner example | Claude Code UI/UX Skill</title>
+<meta name="description" content="Example page built with the skill: a sea kayak trip planner where the tide curve is the waterline and you drag the kayak to choose when to leave.">
+<link rel="canonical" href="https://nicohodt.github.io/claude-code-ui-ux-skill/examples/tide-planner/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root { color-scheme: light; --sky: #dfe9e6; --ink: #0d2f33; --soft: #35595b; --water: #14555a; --deep: #0b3b40; --foam: #f3f8f6; --hull: #f2622e; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--deep); color: var(--ink); font: 1.0625rem/1.55 "IBM Plex Sans", system-ui, sans-serif; }
+.trip { position: relative; display: grid; grid-template-rows: auto 1fr auto; height: max(100svh, 40rem); background: var(--sky); overflow: hidden; }
+.top { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 24rem); gap: 1.5rem clamp(2rem, 6vw, 6rem); align-items: start; padding: clamp(1.25rem, 4vw, 3.25rem) clamp(1.25rem, 5vw, 4.5rem) 0; }
+h1 { margin: 0; max-width: 11ch; font-size: clamp(2.5rem, 6.6vw, 6rem); font-weight: 600; line-height: .97; letter-spacing: -.035em; text-wrap: balance; }
+.answer { padding-top: .5rem; }
+.answer strong { display: block; font-size: clamp(1.35rem, 2vw, 1.75rem); font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.answer p { min-height: 4.7em; margin: .5rem 0 0; color: var(--soft); }
+#sea { position: absolute; inset: 0; width: 100%; height: 100%; }
+.water { fill: var(--water); }
+.leg { fill: none; stroke-width: 7; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.help { stroke: var(--foam); }
+.fight { stroke: var(--hull); }
+.kayak { position: absolute; z-index: 2; left: 0; top: 0; width: 5.5rem; margin: -1.55rem 0 0 -2.75rem; pointer-events: none; }
+.controls { position: relative; z-index: 3; grid-row: 3; padding: 0 0 clamp(1.25rem, 3vw, 2.25rem); color: var(--foam); }
+.row { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; padding: 0 clamp(1.25rem, 5vw, 4.5rem); }
+fieldset { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 0; padding: 0; border: 0; }
+legend { float: left; margin-right: .75rem; padding: 0; }
+.len { position: relative; }
+.len input { position: absolute; inset: 0; opacity: 0; margin: 0; width: 100%; height: 100%; cursor: pointer; }
+.len span { display: grid; place-items: center; min-width: 3.5rem; min-height: 2.75rem; padding: 0 .75rem; border: 1px solid rgb(243 248 246 / .5); border-radius: 6px; font-variant-numeric: tabular-nums; }
+.len input:checked + span { background: var(--foam); border-color: var(--foam); color: var(--ink); font-weight: 600; }
+.len input:focus-visible + span, button:focus-visible, a:focus-visible { outline: 3px solid var(--hull); outline-offset: 3px; }
+button { min-height: 2.75rem; padding: 0 1.25rem; border: 0; border-radius: 6px; background: var(--hull); color: #231006; font: inherit; font-weight: 600; cursor: pointer; transition: scale .12s ease-out; }
+button:active { scale: .97; }
+.time { display: block; width: 100%; height: 3.25rem; margin: 0 0 1rem; background: none; appearance: none; cursor: ew-resize; touch-action: pan-y; }
+.time::-webkit-slider-runnable-track { height: 2px; background: rgb(243 248 246 / .55); }
+.time::-moz-range-track { height: 2px; background: rgb(243 248 246 / .55); }
+.time::-webkit-slider-thumb { appearance: none; width: 2.25rem; height: 2.25rem; margin-top: -1.1rem; border: 0; border-radius: 50%; background: var(--foam); }
+.time::-moz-range-thumb { width: 2.25rem; height: 2.25rem; border: 0; border-radius: 50%; background: var(--foam); }
+.time:focus-visible { outline: 3px solid var(--hull); outline-offset: -3px; }
+.hours { display: flex; justify-content: space-between; margin: 0; padding: 0 1.1rem; list-style: none; font-size: .9375rem; font-variant-numeric: tabular-nums; }
+.read { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem clamp(2rem, 6vw, 6rem); padding: clamp(3rem, 8vw, 7rem) clamp(1.25rem, 5vw, 4.5rem); color: var(--foam); }
+h2 { margin: 0; max-width: 14ch; font-size: clamp(1.75rem, 3.4vw, 3rem); font-weight: 600; line-height: 1.08; letter-spacing: -.025em; }
+.read p { margin: 0 0 1.1rem; max-width: 58ch; }
+a { color: inherit; text-underline-offset: 3px; }
+@media (max-width: 44rem) {
+  .top { grid-template-columns: 1fr; gap: 1rem; }
+  .answer p { min-height: 6.2em; }
+  .kayak { width: 4.25rem; margin: -1.2rem 0 0 -2.1rem; }
+  .hours li:nth-child(even) { display: none; }
+  .row button { width: 100%; }
+  .read { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<main>
+<section class="trip" aria-labelledby="title">
+  <svg id="sea" preserveAspectRatio="none" aria-hidden="true"><path class="water"/><g id="legs"></g></svg>
+  <div class="top">
+    <h1 id="title">Let the tide do half the paddling</h1>
+    <div class="answer" aria-live="polite"><strong id="when"></strong><p id="why"></p></div>
+  </div>
+  <svg class="kayak" viewBox="0 0 88 32" aria-hidden="true"><path fill="#f2622e" d="M1 19c20 3 66 3 86 0-9 9-24 12-43 12S10 28 1 19Z"/><path fill="#0d2f33" d="M37 20c0-8 2-12 7-12s7 4 7 12Z"/><circle cx="44" cy="5" r="4.5" fill="#0d2f33"/><path stroke="#0d2f33" stroke-width="2.4" stroke-linecap="round" d="M21 24 68 5"/></svg>
+  <div class="controls">
+    <label for="time" style="position:absolute;clip-path:inset(50%)">Departure time</label>
+    <input class="time" id="time" type="range" min="0" max="1440" step="10" value="840">
+    <ul class="hours" aria-hidden="true"><li>00</li><li>03</li><li>06</li><li>09</li><li>12</li><li>15</li><li>18</li><li>21</li><li>24</li></ul>
+    <div class="row" style="margin-top:1.25rem">
+      <fieldset><legend>Round trip</legend>
+        <label class="len"><input type="radio" name="len" value="2"><span>2 h</span></label>
+        <label class="len"><input type="radio" name="len" value="4" checked><span>4 h</span></label>
+        <label class="len"><input type="radio" name="len" value="6"><span>6 h</span></label>
+      </fieldset>
+      <button type="button" id="best">Find the easiest start</button>
+    </div>
+  </div>
+</section>
+<section class="read">
+  <h2>Go out on the ebb and come home on the flood</h2>
+  <div>
+    <p>The waterline above is one day of tide. When it falls, water runs out of the fjord and carries you toward the islands. When it rises, it brings you back. A pale line means the current helps. An orange line means you paddle against it.</p>
+    <p>The curve is example data for a coast with a 2.4 metre range. Do not navigate by it.</p>
+    <p><a href="../../">This page was built with the Claude Code UI/UX Skill</a>, starting from the direction "Working demo first".</p>
+  </div>
+</section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const sea = $('sea'), time = $('time'), kayak = document.querySelector('.kayak');
+const PERIOD = 745, HIGH = 590;
+const level = t => Math.cos(2 * Math.PI * (t - HIGH) / PERIOD);
+const falling = t => Math.sin(2 * Math.PI * (t - HIGH) / PERIOD) > 0;
+const clock = t => `${String(Math.floor(t / 60) % 24).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`;
+const length = () => +document.querySelector('[name=len]:checked').value * 60;
+let W, H, mid, amp;
+const inset = 18;
+const x = t => inset + t / 1440 * (W - 2 * inset);
+const y = t => mid - amp * level(t);
+
+function against(start, len) {
+  let minutes = 0;
+  for (let t = start; t < start + len; t += 10) if (falling(t) !== (t - start < len / 2)) minutes += 10;
+  return minutes;
+}
+function line(from, to) {
+  let d = '';
+  for (let t = from; t <= to; t += 10) d += `${d ? 'L' : 'M'}${x(t).toFixed(1)} ${y(t).toFixed(1)}`;
+  return d;
+}
+function draw() {
+  const start = +time.value, len = length(), end = start + len;
+  const spill = Math.ceil(inset / (W - 2 * inset) * 144) * 10;
+  sea.querySelector('.water').setAttribute('d', `${line(-spill, 1440 + spill)}V${H}H${x(-spill)}Z`);
+  const legs = [];
+  let from = start, helps = falling(start) === true;
+  for (let t = start; t <= end; t += 10) {
+    const now = falling(t) === (t - start < len / 2);
+    if (now !== helps || t === end) { legs.push([from, t, helps]); from = t; helps = now; }
+  }
+  $('legs').innerHTML = legs.map(([a, b, ok]) => `<path class="leg ${ok ? 'help' : 'fight'}" d="${line(a, Math.min(b, 1440))}"/>`).join('');
+  const slope = Math.atan2(y(start + 10) - y(start - 10), x(start + 10) - x(start - 10));
+  kayak.style.transform = `translate(${x(start)}px, ${y(start)}px) rotate(${slope}rad)`;
+  const hard = against(start, len);
+  const spell = m => `${Math.floor(m / 60) ? Math.floor(m / 60) + ' h ' : ''}${m % 60 ? m % 60 + ' min' : ''}`.trim();
+  $('when').textContent = `Leave ${clock(start)}, home ${clock(end)}`;
+  $('why').textContent = hard === 0 ? 'The current is with you all the way out and all the way home.'
+    : hard <= len / 4 ? `The current helps for most of the trip. You work against it for ${spell(hard)}.`
+    : `You paddle against the current for ${spell(hard)} of ${len / 60} hours. Try another start.`;
+  time.setAttribute('aria-valuetext', `Leave ${clock(start)}. ${$('why').textContent}`);
+}
+function measure() {
+  const box = sea.getBoundingClientRect();
+  W = box.width; H = box.height;
+  sea.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  const top = document.querySelector('.top').getBoundingClientRect().bottom - box.top;
+  const bottom = document.querySelector('.controls').getBoundingClientRect().top - box.top;
+  amp = Math.min(W * .075, Math.max(18, (bottom - top - 70) / 2));
+  mid = Math.max(top + 50 + amp, bottom - amp - Math.max(24, (bottom - top) * .16));
+  draw();
+}
+$('best').addEventListener('click', () => {
+  const len = length();
+  let best = 360;
+  for (let t = 360; t + len <= 1260; t += 10) if (against(t, len) < against(best, len)) best = t;
+  time.value = best;
+  draw();
+});
+time.addEventListener('input', draw);
+document.querySelectorAll('[name=len]').forEach(el => el.addEventListener('change', draw));
+addEventListener('resize', measure);
+document.fonts.ready.then(measure);
+measure();
+</script>
+</body>
+</html>

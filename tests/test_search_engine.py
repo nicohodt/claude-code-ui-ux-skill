@@ -29,6 +29,9 @@ DOMAIN_QUERIES = {
     "web": "bottom navigation",
     "google-fonts": "inter",
     "gsap": "scroll reveal",
+    "composition": "hero product photo",
+    "effects": "popover transition",
+    "tells": "eyebrow label",
 }
 
 

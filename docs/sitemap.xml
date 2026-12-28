@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/examples/tide-planner/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/ai-design-tells/</loc></url>
   <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/color-palettes/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/css-effects/</loc></url>
   <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/font-pairings/</loc></url>
+  <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/page-layouts/</loc></url>
   <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/</loc></url>
   <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/angular/</loc></url>
   <url><loc>https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/astro/</loc></url>

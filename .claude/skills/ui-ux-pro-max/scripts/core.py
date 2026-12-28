@@ -74,6 +74,21 @@ CSV_CONFIG = {
         "file": "google-fonts.csv",
         "search_cols": ["Family", "Category", "Stroke", "Classifications", "Keywords", "Subsets", "Designers"],
         "output_cols": ["Family", "Category", "Stroke", "Classifications", "Styles", "Variable Axes", "Subsets", "Designers", "Popularity Rank", "Google Fonts URL"]
+    },
+    "composition": {
+        "file": "compositions.csv",
+        "search_cols": ["Composition", "Section", "Keywords", "Best For", "Energy"],
+        "output_cols": ["Composition", "Section", "Energy", "Structure", "Why It Works", "Mobile", "CSS Skeleton", "Best For", "Avoid When"]
+    },
+    "effects": {
+        "file": "effects.csv",
+        "search_cols": ["Effect", "Category", "Keywords", "What It Communicates"],
+        "output_cols": ["Effect", "Category", "What It Communicates", "Code Good", "Fallback", "Performance Cost", "Limit"]
+    },
+    "tells": {
+        "file": "ai-tells.csv",
+        "search_cols": ["Rule ID", "Tell", "Keywords", "Why It Reads Generic"],
+        "output_cols": ["Rule ID", "Tell", "Why It Reads Generic", "Do Instead", "Keep It When", "Severity"]
     }
 }
 
@@ -82,7 +97,7 @@ CSV_CONFIG = {
 UNTRUNCATED_COLS = {
     "Code Example Good", "Code Example Bad", "Code Good", "Code Bad",
     "Implementation Checklist", "Design System Variables", "CSS Import",
-    "Tailwind Config", "GSAP Snippet",
+    "Tailwind Config", "GSAP Snippet", "CSS Skeleton",
 }
 
 STACK_CONFIG = {
@@ -403,7 +418,10 @@ def _domain_keywords():
         "icons": ["icon", "icons", "lucide", "heroicons", "symbol", "glyph", "pictogram", "svg icon"],
         "gsap": ["gsap", "quickto", "scrolltrigger", "stagger", "magnetic cursor", "parallax", "page transition", "scroll reveal", "scroll-triggered", "scrollytelling", "flip plugin", "splittext", "shimmer", "skeleton loader"],
         "react": ["react", "next.js", "nextjs", "suspense", "memo", "usecallback", "useeffect", "rerender", "bundle", "waterfall", "barrel", "dynamic import", "rsc", "server component"],
-        "web": ["aria", "focus", "outline", "semantic", "virtualize", "autocomplete", "form", "input type", "preconnect"]
+        "web": ["aria", "focus", "outline", "semantic", "virtualize", "autocomplete", "form", "input type", "preconnect"],
+        "composition": ["composition", "bento", "page layout", "hero layout", "split screen", "wireframe"],
+        "effects": ["css effect", "view transition", "grain", "scroll-driven", "container query", "popover", "text-wrap", "oklch"],
+        "tells": ["ai slop", "ai-generated", "generic", "looks ai", "ai look", "eyebrow", "cliche"]
     }
     return _DOMAIN_KEYWORDS
 
@@ -413,6 +431,7 @@ def _domain_keywords():
 _DOMAIN_TIEBREAK_ORDER = [
     "ux", "product", "style", "color", "typography", "google-fonts",
     "chart", "landing", "icons", "gsap", "react", "web",
+    "composition", "effects", "tells",
 ]
 
 

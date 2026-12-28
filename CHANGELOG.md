@@ -12,6 +12,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Added
 
+- **Three design directions** (`search.py --directions`) with different layouts, hues and typefaces for one brief.
+- **Design audit** (`audit.py`) for accessibility errors and generic AI patterns.
+- **Three new search domains:** `composition` (28 layouts), `effects` (24 CSS effects) and `tells` (24 patterns to avoid).
+- **Shorter SKILL.md**, about half the length, with the work in five steps.
+
 - **Seven tech stacks:** Solid, Qwik, Remix (React Router), Blazor, Ionic, Lit and Kotlin Multiplatform, for 29 in total.
 - **Eight CJK font pairings** for Japanese, Simplified and Traditional Chinese, and Korean.
 - **Six WCAG 2.2 guidelines:** focus not obscured, dragging movements, target size, consistent help, redundant entry and accessible authentication.

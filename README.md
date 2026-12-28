@@ -26,7 +26,7 @@ This project is based on [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-
 
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/nicohodt/claude-code-ui-ux-skill/tests.yml?branch=main&style=flat-square&label=tests" alt="Test suite status"></a>
-  <img src="https://img.shields.io/badge/tests-235-brightgreen?style=flat-square" alt="235 automated tests">
+  <img src="https://img.shields.io/badge/tests-291-brightgreen?style=flat-square" alt="291 automated tests">
   <img src="https://img.shields.io/badge/WCAG-enforced_in_CI-success?style=flat-square" alt="WCAG contrast enforced in CI">
   <img src="https://img.shields.io/badge/dependencies-0-success?style=flat-square" alt="Zero Python runtime dependencies">
 </p>
@@ -76,7 +76,29 @@ This skill fixes that by giving the agent three things it doesn't have on its ow
 2. **Reasoning rules that map a product to a design.** 164 industry-specific rules that know a banking app should not use AI-purple gradients, and that a meditation app should not use a data-dense dashboard layout.
 3. **A pre-delivery checklist.** Contrast ratios, focus states, touch targets, reduced-motion, responsive breakpoints — checked before the agent says "done".
 
-Ask for *"a landing page for my beauty spa"* and the agent produces this **before** writing a line of CSS:
+### New: three directions and a design audit
+
+<p align="center">
+  <a href="https://nicohodt.github.io/claude-code-ui-ux-skill/examples/tide-planner/"><img src="docs/assets/example-tide-planner.png" alt="Example page built with the skill: a sea kayak planner where the tide curve is the waterline and the kayak marks the departure time" width="800"></a>
+</p>
+
+This [tide planner](https://nicohodt.github.io/claude-code-ui-ux-skill/examples/tide-planner/) was built from one line: *"tide and wind trip planner for sea kayakers"*. The skill suggested "Working demo first", and the tide curve became the page.
+
+**Directions** gives the agent three different starting points instead of one average answer, each with a layout, colors, type and one effect:
+
+```bash
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "house painter" --directions
+```
+
+**Audit** reads the finished code. It reports accessibility errors and [24 generic patterns](https://nicohodt.github.io/claude-code-ui-ux-skill/ai-design-tells/), each with a fix and the case where it is fine to keep:
+
+```bash
+python3 .claude/skills/ui-ux-pro-max/scripts/audit.py src
+```
+
+Both are offline and use only the Python standard library.
+
+The design system generator goes further into tokens. Ask for *"a landing page for my beauty spa"* and the agent produces this **before** writing a line of CSS:
 
 ```
 +----------------------------------------------------------------------------------------+
@@ -230,7 +252,7 @@ Every one of the 195 color palettes is checked in CI on every push:
 
 This surfaced 14 palettes shipping white text on mid-tone backgrounds at ratios as low as **2.28:1** — below even the large-text floor. They're fixed, every component text pair now clears 4.5:1, and the test prevents a regression.
 
-The wider suite — **235 tests** — also covers CSV structural integrity (ragged rows, duplicate columns, sequential IDs, shared stack schema), search behaviour across all 12 domains and 29 stacks, design-system generation, and consistency between the numbers in these docs and the actual database.
+The wider suite — **291 tests** — also covers CSV structural integrity (ragged rows, duplicate columns, sequential IDs, shared stack schema), search behaviour across all 15 domains and 29 stacks, design-system generation, and consistency between the numbers in these docs and the actual database.
 
 ```bash
 pip install pytest && pytest        # run it yourself
@@ -299,6 +321,8 @@ Each rule carries a recommended layout pattern, style priority, color mood, typo
 - **82 font pairings** — curated typography combinations with Google Fonts imports
 - **25 chart types** — recommendations for dashboards and analytics, with library picks
 - **29 tech stacks** — stack-specific implementation guidelines
+- **28 page layouts and 24 CSS effects** — starting code, phone behavior and when to avoid each
+- **Design audit** — finds accessibility errors and generic AI patterns in HTML, CSS, JSX, TSX, Vue, Svelte and Astro
 - **105 UX guidelines** — best practices, anti-patterns, and accessibility rules
 - **164 reasoning rules** — industry-specific design system generation
 - **16 GSAP motion presets** — hover, scroll reveal, stagger, page transition, parallax, loading

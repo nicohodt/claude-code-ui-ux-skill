@@ -122,6 +122,7 @@ export function UIControlsShowcase({
         <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
           <input
             type="text"
+            aria-label="Example text input"
             placeholder="Placeholder text..."
             style={{
               background: surfaceBg,

@@ -5,9 +5,11 @@ UI/UX Pro Max Search - BM25 search engine for UI/UX style guides
 Usage: python search.py "<query>" [--domain <domain>] [--stack <stack>] [--max-results 3]
        python search.py "<query>" --design-system [-p "Project Name"]
        python search.py "<query>" --design-system --persist [-p "Project Name"] --output-dir "<project-root>" [--page "dashboard"]
+       python search.py "<query>" --directions
        python search.py "<query>" --design-system --variance 8 --motion 9 --density 7
 
-Domains: style, color, chart, landing, product, ux, typography, google-fonts, icons, gsap, react, web
+Domains: style, color, chart, landing, product, ux, typography, google-fonts, icons, gsap, react, web,
+         composition, effects, tells
 Stacks: react, nextjs, vue, svelte, astro, swiftui, react-native, flutter, nuxtjs, nuxt-ui,
         html-tailwind, shadcn, jetpack-compose, threejs, angular, laravel
 
@@ -31,6 +33,7 @@ import sys
 import io
 from core import CSV_CONFIG, AVAILABLE_STACKS, MAX_RESULTS, UNTRUNCATED_COLS, search, search_stack
 from design_system import generate_design_system
+from directions import format_directions, generate_directions
 
 # Force UTF-8 for stdout/stderr to handle emojis on Windows (cp1252 default)
 if sys.stdout.encoding and sys.stdout.encoding.lower() != 'utf-8':
@@ -95,6 +98,7 @@ if __name__ == "__main__":
     parser.add_argument("--full", action="store_true", help="Do not truncate long field values in text output")
     # Design system generation
     parser.add_argument("--design-system", "-ds", action="store_true", help="Generate complete design system recommendation")
+    parser.add_argument("--directions", action="store_true", help="Propose three clearly different design directions")
     parser.add_argument("--project-name", "-p", type=str, default=None, help="Project name for design system output")
     parser.add_argument("--format", "-f", choices=["ascii", "markdown"], default="ascii", help="Output format for design system (ignored if --json)")
     # Persistence (Master + Overrides pattern)
@@ -109,8 +113,14 @@ if __name__ == "__main__":
 
     args = parser.parse_args()
 
-    # Design system takes priority
-    if args.design_system:
+    if args.directions:
+        directions = generate_directions(args.query)
+        if args.json:
+            print(json_module.dumps({"query": args.query, "directions": directions}, indent=2, ensure_ascii=False))
+        else:
+            print(format_directions(args.query, directions))
+    # Design system takes priority over domain and stack searches
+    elif args.design_system:
         result = generate_design_system(
             args.query,
             args.project_name,

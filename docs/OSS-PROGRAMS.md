@@ -34,7 +34,7 @@ Every number below is checked by the test suite (`tests/test_advertised_counts.p
 | **Language** | Python (standard library only — zero runtime dependencies) + TypeScript CLI |
 | **Distribution** | npm (`ui-ux-pro-max-cli`), Claude Code plugin marketplace, and 19 assistant integrations |
 | **Database** | 84 UI styles · 195 color palettes · 195 product types · 82 font pairings · 105 UX guidelines · 164 industry reasoning rules · 105 icon entries · 25 chart types · 16 GSAP motion presets · 22 tech-stack guides |
-| **Tests** | 235 tests across data integrity, WCAG contrast, search behaviour and docs/data consistency |
+| **Tests** | 291 tests across data integrity, WCAG contrast, search behaviour and docs/data consistency |
 | **CI** | Python 3.9/3.11/3.13 on Linux, 3.13 on macOS and Windows; CSV validation; domain and stack smoke tests; CLI typecheck, build and end-to-end install; Playwright e2e |
 | **Docs** | English + Simplified Chinese README, contributing guide, roadmap, support policy, security policy, code of conduct |
 | **Privacy** | Fully offline at query time. No API keys, no telemetry, no network calls. |

@@ -26,7 +26,7 @@
 
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/nicohodt/claude-code-ui-ux-skill/tests.yml?branch=main&style=flat-square&label=tests" alt="测试状态"></a>
-  <img src="https://img.shields.io/badge/自动化测试-235-brightgreen?style=flat-square" alt="235 个自动化测试">
+  <img src="https://img.shields.io/badge/自动化测试-291-brightgreen?style=flat-square" alt="291 个自动化测试">
   <img src="https://img.shields.io/badge/WCAG-CI_强制校验-success?style=flat-square" alt="CI 强制校验 WCAG 对比度">
   <img src="https://img.shields.io/badge/依赖-0-success?style=flat-square" alt="零 Python 运行时依赖">
 </p>
@@ -222,7 +222,7 @@ uipro uninstall --global    # 卸载全局安装
 
 这项校验发现了 14 套在中间色调上使用白色文字的配色，最低对比度仅 **2.28:1** —— 低于大号文字的底线。它们已被修复，所有组件文字现在都达到 4.5:1，测试也确保不会再次退化。
 
-完整测试套件共 **235 个测试**，还覆盖 CSV 结构完整性（残缺行、重复列、序号连续性、技术栈统一 schema）、全部 12 个检索域与 29 个技术栈的搜索行为、设计系统生成，以及文档中的数字与实际数据库的一致性。
+完整测试套件共 **291 个测试**，还覆盖 CSV 结构完整性（残缺行、重复列、序号连续性、技术栈统一 schema）、全部 15 个检索域与 29 个技术栈的搜索行为、设计系统生成，以及文档中的数字与实际数据库的一致性。
 
 ```bash
 pip install pytest && pytest        # 你可以自己运行
@@ -291,6 +291,9 @@ pip install pytest && pytest        # 你可以自己运行
 - **82 组字体配对** —— 精选组合，含 Google Fonts 导入代码
 - **25 种图表类型** —— 面向仪表板与分析场景，附图表库推荐
 - **29 种技术栈** —— 各栈专属实现指南
+- **28 种页面布局与 24 种 CSS 效果** —— 含起始代码、移动端表现与不适用场景
+- **三种设计方向** —— `search.py "<需求>" --directions` 给出三个不同的起点
+- **设计审查** —— `audit.py` 检查无障碍错误与 AI 生成设计的常见套路
 - **105 条 UX 指南** —— 最佳实践、反模式与无障碍规则
 - **164 条推理规则** —— 行业特定的设计系统生成
 - **16 组 GSAP 动效预设** —— 悬停、滚动揭示、错落入场、页面转场、视差、加载

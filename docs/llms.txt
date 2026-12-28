@@ -20,3 +20,7 @@ Install in other agents: `npx skills add nicohodt/claude-code-ui-ux-skill --skil
 - [Font pairings](https://nicohodt.github.io/claude-code-ui-ux-skill/font-pairings/)
 - [UX guidelines](https://nicohodt.github.io/claude-code-ui-ux-skill/ux-guidelines/)
 - [Tech stack guidelines](https://nicohodt.github.io/claude-code-ui-ux-skill/stacks/)
+- [Page layouts](https://nicohodt.github.io/claude-code-ui-ux-skill/page-layouts/)
+- [CSS effects](https://nicohodt.github.io/claude-code-ui-ux-skill/css-effects/)
+- [Signs a design was made by AI](https://nicohodt.github.io/claude-code-ui-ux-skill/ai-design-tells/)
+- [Example page](https://nicohodt.github.io/claude-code-ui-ux-skill/examples/tide-planner/)
