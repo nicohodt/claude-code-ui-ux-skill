@@ -152,23 +152,18 @@ export async function renderSkillFile(config: PlatformConfig, isGlobal = false):
     .replace(/\{\{SKILL_OR_WORKFLOW\}\}/g, config.skillOrWorkflow)
     .replace(/\{\{QUICK_REFERENCE\}\}/g, quickRefWithNewline);
 
-  // Rewrite the hardcoded default script path to the platform-specific path
-  const defaultScriptPath = 'skills/ui-ux-pro-max/scripts/search.py';
-  if (config.scriptPath !== defaultScriptPath) {
-    content = content.replace(
-      new RegExp(defaultScriptPath.replace(/\//g, '\\/'), 'g'),
-      config.scriptPath
-    );
+  // Rewrite the hardcoded default scripts folder to the platform-specific one.
+  // Covers every bundled script (search.py, audit.py), not only the entry point.
+  const defaultScriptsDir = 'skills/ui-ux-pro-max/scripts/';
+  const scriptsDir = config.scriptPath.replace(/[^/]+$/, '');
+  if (scriptsDir !== defaultScriptsDir) {
+    content = content.split(defaultScriptsDir).join(scriptsDir);
   }
 
   // For global install, rewrite relative script paths to absolute ~/root/ paths
   if (isGlobal) {
     const globalPrefix = `~/${config.folderStructure.root}/`;
-    // Match any platform's script path pattern (skills/, prompts/, steering/, etc.)
-    content = content.replace(
-      new RegExp(`python3 ${config.scriptPath.replace(/\//g, '\\/')}`, 'g'),
-      `python3 ${globalPrefix}${config.scriptPath}`
-    );
+    content = content.split(`python3 ${scriptsDir}`).join(`python3 ${globalPrefix}${scriptsDir}`);
   }
 
   return frontmatter + content;

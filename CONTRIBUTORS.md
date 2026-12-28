@@ -34,6 +34,7 @@ Contributions of every size count equally here. There is no minimum bar.
 ## Acknowledgements
 
 - [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) by Next Level Builder and its contributors, the project this one is based on
+- Ideas behind the directions, craft rules and audit were shaped by studying [frontend-design](https://github.com/anthropics/skills), [Taste Skill](https://github.com/Leonxlnx/taste-skill), [Impeccable](https://github.com/pbakaus/impeccable), [Emil Kowalski's skills](https://github.com/emilkowalski/skills), [avoid-ai-design](https://github.com/funboy322/avoid-ai-design) and the component categories on [21st.dev](https://21st.dev). No code or text was copied from them
 - The [Contributor Covenant](https://www.contributor-covenant.org) for our [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Google Fonts](https://fonts.google.com) for the typography data underpinning the font pairings
 - Everyone who has filed an issue, asked a question in Discussions, or told someone else about the project

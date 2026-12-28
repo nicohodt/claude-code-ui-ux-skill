@@ -79,7 +79,8 @@ def page(path: str, title: str, description: str, intro: str, body: str) -> str:
         for href, label in [
             ("", "Home"), ("ui-styles/", "UI styles"), ("color-palettes/", "Color palettes"),
             ("font-pairings/", "Font pairings"), ("ux-guidelines/", "UX guidelines"),
-            ("stacks/", "Tech stacks"),
+            ("stacks/", "Tech stacks"), ("page-layouts/", "Page layouts"),
+            ("css-effects/", "CSS effects"), ("ai-design-tells/", "AI design tells"),
         ]
     ).replace('href=""', 'href="./"')
     return f"""<!DOCTYPE html>
@@ -187,6 +188,46 @@ def build() -> dict[str, str]:
             + f'<p>Good</p><pre><code>{escape(r["Code Example Good"])}</code></pre>'
             f'<p>Bad</p><pre><code>{escape(r["Code Example Bad"])}</code></pre></section>' for r in ux))
 
+    tells, layouts, effects = rows("ai-tells.csv"), rows("compositions.csv"), rows("effects.csv")
+    make = ids()
+    out["ai-design-tells/index.html"] = page(
+        "ai-design-tells/", f"{len(tells)} signs a design was made by AI",
+        f"{len(tells)} patterns that make a website look AI-generated, why they read as generic, what to "
+        "do instead and when they are fine to keep.",
+        "Each pattern is fine when it is a choice. Several together make a page look generated. "
+        "The skill can check your code for most of them.",
+        "\n".join(
+            f'<section id="{make(r["Rule ID"])}"><h2>{escape(r["Tell"])}</h2>'
+            f'<p>{escape(r["Why It Reads Generic"])}.</p>'
+            + dl([("Do instead", r["Do Instead"]), ("Keep it when", r["Keep It When"]),
+                  ("Audit rule", r["Rule ID"])]) + "</section>" for r in tells))
+
+    make = ids()
+    out["page-layouts/index.html"] = page(
+        "page-layouts/", f"{len(layouts)} page layouts with CSS",
+        f"{len(layouts)} layouts for heroes, features, pricing, dashboards, forms and articles, with CSS, "
+        "phone behavior and when to avoid each.",
+        "What goes where, why it works, how it changes on phones and the CSS to start from.",
+        "\n".join(
+            f'<section id="{make(r["Composition"])}"><h2>{escape(r["Composition"])}</h2>'
+            f'<p>{escape(r["Structure"])}.</p>'
+            + dl([("Section", r["Section"]), ("Why it works", r["Why It Works"]), ("On phones", r["Mobile"]),
+                  ("Best for", r["Best For"]), ("Avoid when", r["Avoid When"])])
+            + f'<pre><code>{escape(r["CSS Skeleton"])}</code></pre></section>' for r in layouts))
+
+    make = ids()
+    out["css-effects/index.html"] = page(
+        "css-effects/", f"{len(effects)} modern CSS effects with fallbacks",
+        f"{len(effects)} small CSS effects such as popovers, view transitions, grain and scroll reveals, "
+        "with code, fallback and cost.",
+        "Each one says something about the content. Use one or two on a page.",
+        "\n".join(
+            f'<section id="{make(r["Effect"])}"><h2>{escape(r["Effect"])}</h2>'
+            f'<p>{escape(r["What It Communicates"])}.</p>'
+            + dl([("Category", r["Category"]), ("Fallback", r["Fallback"]),
+                  ("Cost", r["Performance Cost"]), ("Limit", r["Limit"])])
+            + f'<pre><code>{escape(r["Code Good"])}</code></pre></section>' for r in effects))
+
     items = []
     for file in sorted((DATA / "stacks").glob("*.csv")):
         key, data = file.stem, rows(f"stacks/{file.name}")
@@ -219,7 +260,7 @@ def build() -> dict[str, str]:
         "Pick a framework to see its rules with good and bad code examples.",
         '<ul class="list">' + "\n".join(items) + "</ul>")
 
-    urls = [""] + sorted(p[: -len("index.html")] for p in out)
+    urls = ["", "examples/tide-planner/"] + sorted(p[: -len("index.html")] for p in out)
     out["sitemap.xml"] = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -247,6 +288,10 @@ Install in other agents: `npx skills add nicohodt/claude-code-ui-ux-skill --skil
 - [Font pairings]({SITE}font-pairings/)
 - [UX guidelines]({SITE}ux-guidelines/)
 - [Tech stack guidelines]({SITE}stacks/)
+- [Page layouts]({SITE}page-layouts/)
+- [CSS effects]({SITE}css-effects/)
+- [Signs a design was made by AI]({SITE}ai-design-tells/)
+- [Example page]({SITE}examples/tide-planner/)
 """
     return out
 

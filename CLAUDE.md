@@ -24,6 +24,9 @@ python3 src/ui-ux-pro-max/scripts/search.py "<query>" --domain <domain> [-n <max
 - `react` - React/Next.js performance patterns
 - `web` - App interface guidelines (iOS/Android/React Native)
 - `google-fonts` - Individual Google Fonts lookup
+- `composition` - Page and section layouts with CSS skeletons
+- `effects` - Modern CSS effects with fallbacks
+- `tells` - Generic AI design patterns and what to do instead
 - `gsap` - GSAP animation skeletons by intensity tier (hover, scroll reveal, stagger, page transition, parallax, loading)
 
 **Design dials (optional, only with `--design-system`):**
@@ -47,6 +50,8 @@ src/ui-ux-pro-max/                # Source of Truth
 │   └── stacks/                   # Stack-specific guidelines
 ├── scripts/
 │   ├── search.py                 # CLI entry point
+│   ├── directions.py             # Three different directions for one brief (--directions)
+│   ├── audit.py                  # Checks finished UI code; rule text lives in ai-tells.csv
 │   ├── core.py                   # BM25 + regex hybrid search engine
 │   └── design_system.py          # Design system generation
 └── templates/
@@ -143,7 +148,7 @@ When modifying files:
 
 ```bash
 pip install pytest
-pytest                     # 235 tests; config lives in pytest.ini
+pytest                     # 291 tests; config lives in pytest.ini
 ```
 
 Tests live in `tests/` at the repo root and run against the **source of truth**

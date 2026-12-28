@@ -41,6 +41,7 @@ export function SearchInput({ value, onChange }: SearchInputProps) {
         type="text"
         value={local}
         onChange={handleChange}
+        aria-label="Search styles"
         placeholder="Search styles..."
         className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-hidden focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder:text-gray-400"
       />

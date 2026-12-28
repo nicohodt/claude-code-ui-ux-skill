@@ -68,7 +68,7 @@ Reference pages for styles, palettes, fonts, UX guidelines and every stack, plus
 2. Verify with the HTML-tag method — paste the `<meta name="google-site-verification" ...>` tag into `<head>` in `docs/index.html`.
 3. Submit `https://nicohodt.github.io/claude-code-ui-ux-skill/sitemap.xml`.
 4. Use **URL Inspection → Request indexing** on the Pages URL and the GitHub repo URL.
-5. Do the same in [Bing Webmaster Tools](https://www.bing.com/webmasters), which can import the site from Search Console. Bing and ChatGPT were the two largest referrers in December 2026.
+5. Bing, Yandex and others are notified automatically by the IndexNow workflow when `docs/` changes. For search data, also add the site in [Bing Webmaster Tools](https://www.bing.com/webmasters), which can import the site from Search Console. Bing and ChatGPT were the two largest referrers in December 2026.
 
 > **robots.txt note:** GitHub Pages only honours `robots.txt` at the *user site root* (`nicohodt.github.io/robots.txt`), which comes from a `nicohodt.github.io` repo — not from this project's `/docs`. That's why no `robots.txt` ships here. The sitemap works regardless once submitted directly.
 

@@ -49,6 +49,16 @@ Extract key information from user request:
   (iOS/Android/React Native/Flutter) and do not apply to desktop-web work —
   safe areas, haptics, bottom nav and Dynamic Type are mobile-only concerns.
 
+### Step 1b: Choose a Direction (new pages and redesigns)
+
+```bash
+python3 skills/ui-ux-pro-max/scripts/search.py "<product> <audience> <key words>" --directions
+```
+
+This returns three different starting points with a layout, colors, type and one effect. Pick or combine, then write down why it fits, the one memorable element taken from the subject, and what you are leaving out. If the same page would suit another company in the same business, change the generic part before writing code. The brief, the brand and an existing design system always win.
+
+Never invent testimonials, logos, user counts or statistics. Do not add labels or descriptions that repeat what the layout already shows.
+
 ### Step 2: Generate Design System (REQUIRED)
 
 **Always start with `--design-system`** to get comprehensive recommendations with reasoning:
@@ -147,7 +157,10 @@ python3 skills/ui-ux-pro-max/scripts/search.py "<keyword>" --domain <domain> [-n
 | React Native perf | `react` | `--domain react "rerender memo list"` |
 | App interface a11y | `web` | `--domain web "accessibilityLabel touch safe-areas"` |
 | Icon suggestions | `icons` | `--domain icons "navigation arrows"` |
-| Individual Google Fonts | `google-fonts` | `--domain google-fonts "variable sans serif"` |
+| Individual Google Fonts | `composition` | Page and section layouts with CSS | hero, pricing, dashboard, sign in, article, footer |
+| `effects` | Modern CSS effects with fallback | popover, view transition, grain, container query |
+| `tells` | Generic AI design patterns and what to do instead | eyebrow, stats, gradient, cards |
+| `google-fonts` | `--domain google-fonts "variable sans serif"` |
 | GSAP animation snippets | `gsap` | `--domain gsap "scroll reveal stagger"` |
 
 ### Step 4: Stack Guidelines
@@ -157,6 +170,16 @@ Get implementation-specific best practices for the user's stack:
 ```bash
 python3 skills/ui-ux-pro-max/scripts/search.py "<keyword>" --stack <stack>
 ```
+
+---
+
+### Step 5: Audit the Finished Code
+
+```bash
+python3 skills/ui-ux-pro-max/scripts/audit.py <changed files or folder>
+```
+
+Fix every error. For each generic default it lists, change it or be able to say why this page needs it. Three or more on one page means the layout needs work. If you can take screenshots, check 1440px and 390px as well.
 
 ---
 
