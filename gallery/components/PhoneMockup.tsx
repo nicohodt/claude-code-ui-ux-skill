@@ -58,7 +58,7 @@ export function PhoneMockup({ children }: PhoneMockupProps) {
               </svg>
               {/* Battery */}
               <div className="flex items-center">
-                <div className="w-5 h-2.5 border border-current rounded-sm relative">
+                <div className="w-5 h-2.5 border border-current rounded-xs relative">
                   <div className="absolute inset-0.5 bg-current rounded-[1px]" />
                 </div>
                 <div className="w-0.5 h-1 bg-current rounded-r-sm" />

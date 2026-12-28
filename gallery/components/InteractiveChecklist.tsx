@@ -43,7 +43,7 @@ export function InteractiveChecklist({ checklist }: InteractiveChecklistProps) {
               type="checkbox"
               checked={checked.has(i)}
               onChange={() => toggle(i)}
-              className="mt-0.5 rounded border-gray-300 dark:border-gray-600 text-blue-500 focus:ring-blue-500"
+              className="mt-0.5 rounded-sm border-gray-300 dark:border-gray-600 text-blue-500 focus:ring-blue-500"
             />
             <span
               className={`text-xs leading-relaxed transition-colors ${
