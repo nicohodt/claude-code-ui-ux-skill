@@ -64,6 +64,8 @@ Reference pages for styles, palettes, fonts, UX guidelines and every stack, plus
 
 ## 4. Google Search Console
 
+> The site is verified with `docs/googleb970e295bd5779db.html` and a meta tag in `docs/index.html`. Keep both, or Search Console loses access.
+
 1. Add `https://nicohodt.github.io/claude-code-ui-ux-skill/` as a property at [search.google.com/search-console](https://search.google.com/search-console).
 2. Verify with the HTML-tag method — paste the `<meta name="google-site-verification" ...>` tag into `<head>` in `docs/index.html`.
 3. Submit `https://nicohodt.github.io/claude-code-ui-ux-skill/sitemap.xml`.
