@@ -6,7 +6,8 @@
 
 <p align="center">
   <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.md">🇺🇸 English</a> |
-  <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.zh.md">🇨🇳 简体中文</a>
+  <a href="https://github.com/nicohodt/claude-code-ui-ux-skill/blob/main/README.zh.md">🇨🇳 简体中文</a> |
+  <a href="README.tr.md">🇹🇷 Türkçe</a>
 </p>
 
 <p align="center">
